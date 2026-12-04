@@ -149,3 +149,17 @@
  #direction .offering-card:hover { border-color:transparent; box-shadow:0 8px 25px -12px #9560c337,inset 0 1px 0 #fff; }
  #faq .closing-question:hover { border-color:transparent; }
 }
+
+/* Mobile colour continuity and clearer section/project hierarchy. */
+@media(max-width:700px) {
+ #direction .offering-card:nth-child(odd) { --card-flow:180deg; }
+ #direction .offering-card:nth-child(even) { --card-flow:0deg; }
+ #direction .solutions-heading h2,
+ .page-landing #work[data-premium-projects] .section-header h2,
+ #process .process-heading h2,
+ #faq .closing-faq-heading h2 {
+   font-size:clamp(35px,9vw,42px); font-weight:600; line-height:1.12;
+   letter-spacing:-.045em; color:#352044;
+ }
+ .page-landing #work[data-premium-projects] .section-header { margin-bottom:34px; }
+}
