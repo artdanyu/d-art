@@ -7,6 +7,10 @@
     button.setAttribute('aria-controls', dialog.id);
     button.addEventListener('click', () => {
       opener = button;
+      const topic = button.dataset.contactTopic;
+      dialog.querySelector('#contact-modal-description').textContent = topic ? 'Ваше решение: ' + topic + '. Выберите удобный способ связи.' : 'Выберите удобный способ связи.';
+      const telegram = dialog.querySelector('a[href^="https://t.me/"]');
+      telegram.href = 'https://t.me/danproj' + (topic ? '?text=' + encodeURIComponent('Здравствуйте! Хочу обсудить решение «' + topic + '».') : '');
       dialog.showModal();
       document.body.classList.add('contact-modal-open');
     });

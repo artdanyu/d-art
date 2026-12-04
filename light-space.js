@@ -31,7 +31,7 @@
   const update = () => {
     const base = main.getBoundingClientRect().top;
     const box = selector => {
-      const node = main.querySelector(selector);
+      const node = main.querySelector(selector) || main.querySelector('#direction');
       if (!node) return {top:0,height:0};
       const rect = node.getBoundingClientRect();
       return {top:rect.top-base,height:rect.height};
