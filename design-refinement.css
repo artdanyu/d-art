@@ -101,59 +101,78 @@
 
 #direction .offering-icon img { position:relative; z-index:1; }
 
-/* Mirrored colour flow: cool centre, lavender outer edges. */
-#direction .offering-card { --card-flow:90deg; background:linear-gradient(var(--card-flow),#eee5faad 0%,#f7f6fbd9 48%,#e3f3fcad 100%); }
-#direction .offering-card:nth-child(even) { --card-flow:270deg; }
-#work .product-launches { margin-top:24px; margin-bottom:0; }
-@media(hover:hover) and (pointer:fine) {
- #direction .offering-card:hover { background:linear-gradient(var(--card-flow),#e9dcf8c2 0%,#faf8fce6 48%,#dcf0fbc2 100%); }
+/* Quiet catalogue surfaces keep the illustrations and offer titles prominent. */
+#direction .offering-card {
+  border-color: #e4dfeb;
+  background: #ffffffed;
+  box-shadow: none;
 }
-@media(max-width:700px) {
- #direction .offering-card,#direction .offering-card:nth-child(even) { --card-flow:180deg; }
- #work .product-launches { margin-top:16px; }
+#direction .offering-icon::before { opacity: .25; }
+#direction .offering-card summary { min-height: 0; }
+#direction .offering-overview { min-height: 150px; }
+#direction .offering-title { min-height: 0; }
+#direction .offering-description { color: #61596b; }
+#direction .offering-card[open] { border-color: #b9a2cd; }
+@media (hover:hover) and (pointer:fine) {
+  #direction .offering-card:hover { background: #fcfaff; border-color: #bda8cf; }
 }
 
-/* FAQ: clear controls and the same lavender-to-ice glass as the solutions. */
-#faq .closing-faq-layout { gap:48px; grid-template-columns:.8fr 1.5fr; }
-#faq .closing-faq-heading { position:relative; padding:28px 0; }
-#faq .closing-eyebrow { color:#79539c; }
-#faq .closing-faq-heading > p:last-child { color:#6b5c79; font-size:15px; }
-#faq .closing-faq-heading::after { content:''; display:block; width:72px; height:3px; margin-top:30px; border-radius:4px; background:linear-gradient(90deg,#a887d5,#acd7ed); }
-#faq .closing-accordion { gap:12px; }
-#faq .closing-question { border:1px solid #cdb9e2; border-radius:21px; background:linear-gradient(110deg,#f0e8fbbd,#ffffffc9 55%,#eaf5fca6); box-shadow:0 6px 24px -19px #79589c40,inset 0 1px 0 #fff; transition:border-color .25s,box-shadow .25s,background .25s; }
-#faq .closing-question summary { grid-template-columns:32px 1fr 32px; gap:15px; padding:21px 22px; font-size:15px; color:#493258; font-weight:500; }
-#faq .closing-question-number { display:grid; place-items:center; width:30px; height:30px; border:1px solid #e0d0ee; border-radius:10px; background:#ffffff8c; color:#8963a8; font-size:10px; }
-#faq .closing-question-toggle { width:32px; height:32px; background:#ffffffb3; border-color:#cbb2e1; box-shadow:0 3px 9px #8256a30d; }
-#faq .closing-question-toggle::before,#faq .closing-question-toggle::after { width:10px; background:#8254a7; }
-#faq .closing-question[open] { border-color:#ad87ce; background:linear-gradient(110deg,#eee2fabd,#fffcffed 58%,#e6f3fbb3); box-shadow:0 10px 30px -20px #8753b35c,inset 0 1px 0 #fff; }
-#faq .closing-question[open] .closing-question-toggle { background:linear-gradient(135deg,#8055b0,#a183cb); border-color:#946bc1; }
-#faq .closing-question[open] .closing-question-toggle::before,#faq .closing-question[open] .closing-question-toggle::after { background:white; }
-#faq .closing-answer { margin:0 22px 0 69px; padding:17px 0 23px; border-top:1px solid #dccceaad; color:#64516e; font-size:14px; line-height:1.85; }
-@media(hover:hover) and (pointer:fine) { #faq .closing-question:hover { border-color:#ad87ce; box-shadow:0 8px 25px -16px #956ac34a; } }
-@media(max-width:900px) { #faq .closing-faq-layout { grid-template-columns:1fr; gap:25px; } #faq .closing-faq-heading { padding:0; } }
-@media(max-width:640px) {
- #faq .closing-question summary { grid-template-columns:26px 1fr 28px; gap:10px; padding:18px 14px; font-size:14px; }
- #faq .closing-question-number { width:26px; height:26px; border-radius:8px; font-size:9px; }
- #faq .closing-question-toggle { width:28px; height:28px; }
- #faq .closing-answer { margin:0 16px; padding:16px 0 21px; font-size:13px; }
- #faq .closing-faq-heading::after { margin-top:20px; }
+#work .product-launches { margin-top: 24px; margin-bottom: 0; }
+.page-landing #work[data-premium-projects] .case-card--featured {
+  background: radial-gradient(ellipse at 82% 55%, #ddd6fa 0%, transparent 48%),
+              linear-gradient(120deg, #fffdff, #efedf9);
+  box-shadow: 0 16px 48px -32px #68528980, inset 0 1px 0 #fff;
 }
-@media(prefers-reduced-motion:reduce) { #faq .closing-question { transition:none; } }
+.page-landing #work[data-premium-projects] .case-card--featured h3 {
+  font-size: clamp(32px, 3.6vw, 54px);
+  line-height: 1.08;
+}
 
-/* Gradient surfaces define the cards; retain keyboard focus without visible frames. */
-#direction .offering-card,
-#direction .offering-card[open],
+#faq .closing-faq-layout { gap: 48px; grid-template-columns: .8fr 1.5fr; }
+#faq .closing-eyebrow { color: #79539c; }
+#faq .closing-faq-heading > p:last-child { color: #655b70; font-size: 15px; }
+#faq .closing-accordion { gap: 0; border-top: 1px solid #dcd6e4; }
 #faq .closing-question,
-#faq .closing-question[open] { border-color:transparent; }
-@media(hover:hover) and (pointer:fine) {
- #direction .offering-card:hover { border-color:transparent; box-shadow:0 8px 25px -12px #9560c337,inset 0 1px 0 #fff; }
- #faq .closing-question:hover { border-color:transparent; }
+#faq .closing-question[open] {
+  border: 0;
+  border-bottom: 1px solid #dcd6e4;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  backdrop-filter: none;
 }
-
-/* Mobile colour continuity and clearer section/project hierarchy. */
-@media(max-width:700px) {
- #direction .offering-card:nth-child(odd) { --card-flow:180deg; }
- #direction .offering-card:nth-child(even) { --card-flow:0deg; }
+#faq .closing-question summary {
+  grid-template-columns: minmax(0, 1fr) 28px;
+  gap: 16px;
+  padding: 19px 8px;
+  font-size: 16px;
+  font-weight: 500;
+  color: #382d42;
+}
+#faq .closing-question summary:focus-visible { outline-offset: -2px; border-radius: 6px; }
+#faq .closing-question-toggle { width: 28px; height: 28px; border: 0; }
+#faq .closing-question-toggle::before,
+#faq .closing-question-toggle::after { width: 14px; background: #72508d; }
+#faq .closing-question[open] .closing-question-toggle { background: #eee8f5; }
+#faq .closing-answer {
+  margin: 0;
+  padding: 0 48px 22px 8px;
+  font-size: 15px;
+  line-height: 1.7;
+  color: #574e60;
+}
+@media (hover:hover) and (pointer:fine) {
+  #faq .closing-question:hover { box-shadow: none; }
+  #faq .closing-question summary:hover { color: #7142a0; }
+}
+@media (max-width:900px) {
+  #faq .closing-faq-layout { grid-template-columns: 1fr; gap: 24px; }
+}
+@media (max-width:700px) {
+  #direction .offering-overview { min-height: 0; }
+  #direction .offering-card summary { padding-block: 18px; }
+  #work .product-launches { margin-top: 16px; }
+  #faq .closing-answer { padding-right: 12px; }
  #direction .solutions-heading h2,
  .page-landing #work[data-premium-projects] .section-header h2,
  #process .process-heading h2,
