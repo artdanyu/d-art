@@ -2,6 +2,13 @@
 <html lang="ru">
   <head>
     <meta charset="UTF-8" />
+    <script>
+      try {
+        if (localStorage.getItem("dart-theme") === "dark") {
+          document.documentElement.dataset.theme = "dark";
+        }
+      } catch {}
+    </script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>D-Art - ИИ-решения под ключ. От идеи до запуска.</title>
     <meta
@@ -27,6 +34,8 @@
     <link rel="apple-touch-icon" href="Images/dart-favicon-180.png" />
       <link rel="stylesheet" href="commercial-premium.css?v=1" />
       <link rel="stylesheet" href="design-refinement.css?v=12" />
+      <link rel="stylesheet" href="theme-preview.css?v=6" />
+      <script src="theme-preview.js" defer></script>
   </head>
   <body class="page-landing">
     <div class="site-bg-orb orb-1" data-parallax></div>
@@ -50,6 +59,10 @@
         <a href="#direction">Решения</a>
         <a href="#work">Проекты</a>
         <a href="#faq">Частые вопросы</a>
+        <button type="button" id="theme-toggle" aria-label="Тёмная тема" aria-pressed="false" title="Сменить тему" hidden>
+          <span class="theme-sun" aria-hidden="true">☀</span>
+          <span class="theme-moon" aria-hidden="true">☾</span>
+        </button>
         <button type="button" class="header-contact" data-cw-start>Обсудить задачу <span aria-hidden="true">↗</span></button>
       </nav>
     </header>
@@ -75,8 +88,8 @@
 <section class="section solutions-premium" id="direction" aria-labelledby="solutions-title"><div class="container"><header class="solutions-heading"><p class="commercial-eyebrow">ЦИФРОВЫЕ РЕШЕНИЯ</p><h2 id="solutions-title">Решения для вашего бизнеса</h2><p>Искусственный интеллект и цифровые технологии для повседневных задач.</p></header><div class="offerings-grid"><details class="offering-card offering-card--blue" id="solution-avito">
  <summary aria-labelledby="offering-title-avito" aria-describedby="offering-desc-avito">
   <span class="offering-icon" aria-hidden="true"><img src="Images/solution-avito-lavender.webp" width="112" height="112" alt="" loading="lazy" decoding="async" /></span>
-  <span class="offering-overview"><span class="offering-label">ПРОДАЖИ</span><span class="offering-title" id="offering-title-avito">ИИ для Авито</span><span class="offering-description" id="offering-desc-avito">Создание объявлений, общение с клиентами и обработка заявок.</span><span class="offering-more"><span class="when-closed">Подробнее</span><span class="when-open">Свернуть</span><i aria-hidden="true">↗</i></span></span>
- </summary><div class="offering-body"><p>ИИ-помощник для работы с объявлениями и покупателями.</p><ul><li>Готовит описания объявлений по информации о товарах и услугах.</li><li>Помогает отвечать на повторяющиеся вопросы покупателей.</li><li>Собирает и передаёт обращения при доступности подключения.</li></ul><div class="solution-outcome"><span>РЕЗУЛЬТАТ</span><p>Меньше ручной работы, быстрее обработка обращений.</p></div><button type="button" class="solution-cta" data-cw-start data-contact-topic="ИИ для работы с Авито">Обсудить это решение <span aria-hidden="true">↗</span></button></div></details>
+  <span class="offering-overview"><span class="offering-label">ПРОДАЖИ</span><span class="offering-title" id="offering-title-avito">ИИ для Авито</span><span class="offering-description" id="offering-desc-avito">Самостоятельно ведёт аккаунт на Авито и общается с покупателями.</span><span class="offering-more"><span class="when-closed">Подробнее</span><span class="when-open">Свернуть</span><i aria-hidden="true">↗</i></span></span>
+ </summary><div class="offering-body"><p>ИИ-помощник для работы с объявлениями и покупателями.</p><ul><li>Самостоятельно ведёт аккаунт на Авито: генерирует изображения и публикует объявления. Следит за ценами и предложениями конкурентов, анализирует качество и результаты каждого объявления.</li><li>Готовит описания объявлений по информации о товарах и услугах.</li><li>Сам ведёт переписку с покупателями, отвечает на вопросы о товарах и услугах и уточняет детали заказа.</li><li>Собирает и передаёт обращения при доступности подключения.</li></ul><div class="solution-outcome"><span>РЕЗУЛЬТАТ</span><p>Меньше ручной работы, быстрее обработка обращений.</p></div><button type="button" class="solution-cta" data-cw-start data-contact-topic="ИИ для работы с Авито">Обсудить это решение <span aria-hidden="true">↗</span></button></div></details>
 <details class="offering-card offering-card--violet" id="solution-smm">
  <summary aria-labelledby="offering-title-smm" aria-describedby="offering-desc-smm">
   <span class="offering-icon" aria-hidden="true"><img src="Images/direction-chat.webp" width="112" height="112" alt="" loading="lazy" decoding="async" /></span>
@@ -86,7 +99,7 @@
  <summary aria-labelledby="offering-title-sales" aria-describedby="offering-desc-sales">
   <span class="offering-icon" aria-hidden="true"><img src="Images/solution-sales-lavender.webp" width="112" height="112" alt="" loading="lazy" decoding="async" /></span>
   <span class="offering-overview"><span class="offering-label">ПРОДАЖИ</span><span class="offering-title" id="offering-title-sales">ИИ-менеджер по продажам</span><span class="offering-description" id="offering-desc-sales">Консультации клиентов и обработка заявок 24/7.</span><span class="offering-more"><span class="when-closed">Подробнее</span><span class="when-open">Свернуть</span><i aria-hidden="true">↗</i></span></span>
- </summary><div class="offering-body"><p>От первого обращения до задачи в CRM.</p><ul><li>Отвечает на типовые вопросы и уточняет потребности клиента.</li><li>Фиксирует обращения из подключённых каналов в CRM.</li><li>Создаёт задачи и напоминает менеджерам о следующих действиях.</li></ul><div class="solution-outcome"><span>РЕЗУЛЬТАТ</span><p>Быстрее обработка заявок, меньше потерянных обращений.</p></div><button type="button" class="solution-cta" data-cw-start data-contact-topic="ИИ-менеджер по продажам">Обсудить это решение <span aria-hidden="true">↗</span></button></div></details>
+ </summary><div class="offering-body"><p>От первого обращения до задачи в CRM.</p><ul><li>Отвечает на типовые и сложные вопросы, уточняет потребности клиента.</li><li>Фиксирует обращения из подключённых каналов в CRM.</li><li>Создаёт задачи и напоминает менеджерам о следующих действиях.</li></ul><div class="solution-outcome"><span>РЕЗУЛЬТАТ</span><p>Быстрее обработка заявок, меньше потерянных обращений.</p></div><button type="button" class="solution-cta" data-cw-start data-contact-topic="ИИ-менеджер по продажам">Обсудить это решение <span aria-hidden="true">↗</span></button></div></details>
 <details class="offering-card offering-card--violet" id="solution-executive">
  <summary aria-labelledby="offering-title-executive" aria-describedby="offering-desc-executive">
   <span class="offering-icon" aria-hidden="true"><img src="Images/solution-executive-lavender.webp" width="112" height="112" alt="" loading="lazy" decoding="async" /></span>
@@ -206,7 +219,7 @@
             </div>
           </article>
 
-          <div class="product-launches"><article class="product-launch product-launch--smm"><div class="product-launch-copy"><span class="commercial-eyebrow">КОНТЕНТ И КОММУНИКАЦИИ</span><h3>AI SMM — автоматизация соцсетей</h3><p>Система полного цикла: контент-план, тексты на основе базы знаний, генерация изображений, проверка ИИ-редактором и публикация после согласования.</p><p>Используется для ведения канала проекта «Пространство».</p><span class="product-focus">Контент-план · База знаний · Тексты и изображения · ИИ-редактор · Публикация</span><a class="product-link" href="https://t.me/ProstranstvoPW" target="_blank" rel="noopener noreferrer">Посмотреть результат работы <span aria-hidden="true">↗</span></a></div><div class="product-launch-art" aria-hidden="true"><span class="product-monogram">SMM<span>AI</span></span><img src="Images/direction-chat.webp" width="300" height="300" alt="" loading="lazy" /></div></article><article class="product-launch product-launch--images"><div class="product-launch-copy"><span class="commercial-eyebrow">ВИЗУАЛЬНЫЙ КОНТЕНТ</span><h3>ИИ-генератор изображений</h3><p>Генерация изображений по текстовому описанию в телеграме.</p><p>Рекламные материалы, иллюстрации, карточки товаров, художественные изображения и контент для соцсетей.</p><span class="product-focus">Генеративный ИИ · Визуальный контент · Бот в телеграме</span><a class="product-link" href="https://t.me/Ai1_Image_creator_bot" target="_blank" rel="noopener noreferrer">Попробовать генератор <span aria-hidden="true">↗</span></a></div><div class="product-launch-art" aria-hidden="true"><span class="product-monogram">ART<span>AI</span></span><img src="Images/direction-web.webp" width="300" height="300" alt="" loading="lazy" /></div></article></div>
+          <div class="product-launches"><article class="product-launch product-launch--smm"><div class="product-launch-copy"><span class="commercial-eyebrow">КОНТЕНТ И КОММУНИКАЦИИ</span><h3>AI SMM - автоматизация соцсетей</h3><p>Система полного цикла: контент-план, тексты на основе базы знаний, генерация изображений, проверка ИИ-редактором и публикация после согласования.</p><p>Используется для ведения канала проекта «Пространство».</p><span class="product-focus">Контент-план · База знаний · Тексты и изображения · ИИ-редактор · Публикация</span><a class="product-link" href="https://t.me/ProstranstvoPW" target="_blank" rel="noopener noreferrer">Посмотреть результат работы <span aria-hidden="true">↗</span></a></div><div class="product-launch-art" aria-hidden="true"><span class="product-monogram">SMM<span>AI</span></span><img src="Images/direction-chat.webp" width="300" height="300" alt="" loading="lazy" /></div></article><article class="product-launch product-launch--images"><div class="product-launch-copy"><span class="commercial-eyebrow">ВИЗУАЛЬНЫЙ КОНТЕНТ</span><h3>ИИ-генератор изображений</h3><p>Генерация изображений по текстовому описанию в телеграме.</p><p>Рекламные материалы, иллюстрации, карточки товаров, художественные изображения и контент для соцсетей.</p><span class="product-focus">Генеративный ИИ · Визуальный контент · Бот в телеграме</span><a class="product-link" href="https://t.me/Ai1_Image_creator_bot" target="_blank" rel="noopener noreferrer">Попробовать генератор <span aria-hidden="true">↗</span></a></div><div class="product-launch-art" aria-hidden="true"><span class="product-monogram">ART<span>AI</span></span><img src="Images/direction-web.webp" width="300" height="300" alt="" loading="lazy" /></div></article></div>
 
           <article class="hotel-project" aria-labelledby="hotel-project-title">
             <div class="hotel-project__copy">
@@ -314,7 +327,7 @@
             </details>
             <details class="closing-question" name="dart-faq">
               <summary><span>Что потребуется для начала работы?</span><span class="closing-question-toggle" aria-hidden="true"></span></summary>
-              <div class="closing-answer"><p>Описание задачи и примеры рабочих ситуаций. При необходимости — данные, доступы к системам и контакт для согласований.</p></div>
+              <div class="closing-answer"><p>Описание задачи и примеры рабочих ситуаций. При необходимости - данные, доступы к системам и контакт для согласований.</p></div>
             </details>
             <details class="closing-question" name="dart-faq">
               <summary><span>Можно ли интегрировать ИИ в существующие системы?</span><span class="closing-question-toggle" aria-hidden="true"></span></summary>
