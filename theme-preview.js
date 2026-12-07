@@ -1,5 +1,16 @@
 const themeToggle = document.getElementById("theme-toggle");
 const themeRoot = document.documentElement;
+const mobileHeader = window.matchMedia("(max-width: 1023px)");
+const menuButton = document.getElementById("nav-toggle");
+const contactButton = document.querySelector("#site-nav .header-contact");
+
+function positionThemeToggle() {
+  const nextButton = mobileHeader.matches ? menuButton : contactButton;
+  nextButton.before(themeToggle);
+}
+
+positionThemeToggle();
+mobileHeader.addEventListener("change", positionThemeToggle);
 themeToggle.hidden = false;
 themeToggle.setAttribute("aria-pressed", String(themeRoot.dataset.theme === "dark"));
 

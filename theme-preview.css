@@ -132,7 +132,9 @@
   [data-theme="dark"] #direction .offering-card:hover { background: #302e38; border-color: #fff; }
 }
 @media (max-width: 1023px) {
-  #theme-toggle { align-self: flex-start; margin-inline: 10px; }
+  #topbar { column-gap: 8px; }
+  #theme-toggle { margin-inline-start: auto; flex-shrink: 0; }
+  #topbar .nav-toggle { margin-inline-start: 0; }
   [data-theme="dark"] #topbar .nav { background: #25252d; border-color: #53505c; }
 }
 [data-theme="dark"] {
