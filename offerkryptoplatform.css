@@ -1,4 +1,4 @@
-/* White-label crypto offer — premium fintech visuals (scoped) */
+/* White-label crypto offer - premium fintech visuals (scoped) */
 
 .page-wl-offer {
   --wl-accent: linear-gradient(135deg, #38bdf8, #a78bfa 45%, #f472b6);
@@ -34,7 +34,7 @@
   position: relative;
 }
 
-/* Hero одна колонка — контент по центру viewport (перебивает text-align:left у .page-hero--split .page-hero__inner) */
+/* Hero одна колонка - контент по центру viewport (перебивает text-align:left у .page-hero--split .page-hero__inner) */
 .page-hero--wl.page-hero--wl-solo.page-hero--split {
   display: flex;
   flex-direction: column;
@@ -185,7 +185,7 @@
     inset 0 1px 0 rgba(255, 255, 255, 0.75);
 }
 
-/* Галочка в квадрате — бирюзовый неон (как орб слева) */
+/* Галочка в квадрате - бирюзовый неон (как орб слева) */
 .wl-neon-check {
   flex-shrink: 0;
   width: 2.5rem;
@@ -291,7 +291,7 @@
   line-height: 1.55;
 }
 
-/* Solution — focal visual */
+/* Solution - focal visual */
 .wl-solution-shell {
   position: relative;
   border-radius: clamp(22px, 3vw, 28px);
@@ -538,7 +538,7 @@ html:not(.reduce-ui-motion) .wl-float-chip {
   flex-grow: 1;
 }
 
-/* Поток монетизации — кошелёк в центре */
+/* Поток монетизации - кошелёк в центре */
 .wl-money-flow {
   position: relative;
   border-radius: var(--radius-lg);
@@ -751,7 +751,7 @@ html:not(.reduce-ui-motion) .wl-money-flow.is-inview .wl-money-flow__path--d {
   line-height: 1.45;
 }
 
-/* Готовность — список с неон-галочками */
+/* Готовность - список с неон-галочками */
 .wl-ready-list {
   list-style: none;
   margin: 0 auto;

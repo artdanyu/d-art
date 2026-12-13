@@ -13,14 +13,9 @@
     <title>D-Art - ИИ-решения под ключ. От идеи до запуска.</title>
     <meta
       name="description"
-      content="ИИ-решения под ключ для продаж, маркетинга и управления. Автоматизация бизнеса, сайты, боты и цифровые продукты - от идеи до запуска."
+      content="ИИ-решения под ключ для личных задач и работы команды. Персональные ИИ-ассистенты, чат-боты, сайты и автоматизация бизнес-процессов."
     />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"
-      rel="stylesheet"
-    />
+    <link rel="preload" href="fonts/inter/inter-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="styles.css?v=landing-light-6" />
     <link rel="stylesheet" href="hero-premium.css?v=1" />
     <link rel="stylesheet" href="projects-premium.css?v=4" />
@@ -32,10 +27,11 @@
     <link rel="icon" href="Images/dart-favicon-32.png" type="image/png" sizes="32x32" />
     <link rel="icon" href="Images/dart-favicon-192.png" type="image/png" sizes="192x192" />
     <link rel="apple-touch-icon" href="Images/dart-favicon-180.png" />
-      <link rel="stylesheet" href="commercial-premium.css?v=1" />
-      <link rel="stylesheet" href="design-refinement.css?v=12" />
-      <link rel="stylesheet" href="theme-preview.css?v=7" />
-      <script src="theme-preview.js?v=2" defer></script>
+    <link rel="stylesheet" href="commercial-premium.css?v=1" />
+    <link rel="stylesheet" href="design-refinement.css?v=12" />
+    <link rel="stylesheet" href="theme-preview.css?v=8" />
+    <link rel="stylesheet" href="landing.css?v=2" />
+    <script src="theme-preview.js?v=2" defer></script>
   </head>
   <body class="page-landing">
     <div class="site-bg-orb orb-1" data-parallax></div>
@@ -58,6 +54,7 @@
       <nav class="nav" id="site-nav" aria-label="Основная навигация">
         <a href="#direction">Решения</a>
         <a href="#work">Проекты</a>
+        <a href="#pricing">Стоимость</a>
         <a href="#faq">Частые вопросы</a>
         <button type="button" id="theme-toggle" aria-label="Тёмная тема" aria-pressed="false" title="Сменить тему" hidden>
           <span class="theme-sun" aria-hidden="true">☀</span>
@@ -68,80 +65,249 @@
     </header>
 
     <main>
-<section class="hero section hero-premium" id="hero" aria-labelledby="hero-heading">
+      <section class="hero section hero-premium" id="hero" aria-labelledby="hero-heading">
         <div class="premium-copy">
           <h1 id="hero-heading" class="premium-title">
             <span>ИИ-решения под ключ</span><span class="hero-accent">От идеи до запуска</span>
           </h1>
-          <p class="premium-subtitle">Создаём цифровые продукты и внедряем искусственный интеллект. Разработка сайтов, приложений и ботов для телеграма и макса под ваши задачи.</p>
+          <p class="premium-subtitle">Создаём персональных ИИ‑помощников, ботов и сайты. Автоматизируем повседневные задачи и работу целых команд.</p>
           <div class="premium-actions">
-            <a href="#direction" class="premium-button premium-button--primary">Выбрать решение <span aria-hidden="true">↓</span></a>
-            <button type="button" class="premium-button premium-button--secondary" data-cw-start>Обсудить задачу <span aria-hidden="true">↗</span></button>
+            <button type="button" class="premium-button premium-button--primary" data-cw-start>Обсудить задачу <span aria-hidden="true">↗</span></button>
+            <a href="#direction" class="premium-button premium-button--secondary">Посмотреть решения <span aria-hidden="true">↓</span></a>
           </div>
         </div>
-        <div class="premium-stage" aria-hidden="true">
-          <img class="premium-sculpture" src="Images/hero-modules.webp" width="1536" height="1024" alt="" fetchpriority="high" decoding="async" />
+        <div class="premium-stage">
+          <div class="module-art" aria-hidden="true">
+            <img class="premium-sculpture" src="Images/hero-modules.webp" width="1536" height="1024" alt="" fetchpriority="high" />
+          </div>
+          <a class="module-link key-code" href="#solution-web"><span>Разработка</span></a>
+          <a class="module-link key-gear" href="#solution-automation"><span>Автоматизация</span></a>
+          <a class="module-link key-chart" href="#solution-executive"><span>Аналитика</span></a>
+          <a class="module-link key-star" href="#solution-sales"><span>ИИ-помощники</span></a>
         </div>
-        <p class="premium-expertise" aria-label="Направления разработки"><span>Автоматизация бизнеса</span><i aria-hidden="true">·</i><span>ИИ-помощники</span><i aria-hidden="true">·</i><span>Цифровые продукты</span><i aria-hidden="true">·</i><span>Платформы и сайты</span></p>
+        <div class="proof-strip">
+          <a href="#work">Собственные ИИ-продукты</a>
+          <a href="#solution-automation">Интеграции с CRM и 1С</a>
+          <a href="#solution-bots">Telegram и MAX</a>
+          <a href="#process" data-stage="4">Поддержка после запуска</a>
+        </div>
       </section>
 
-<section class="section solutions-premium" id="direction" aria-labelledby="solutions-title"><div class="container"><header class="solutions-heading"><p class="commercial-eyebrow">ЦИФРОВЫЕ РЕШЕНИЯ</p><h2 id="solutions-title">Решения для вашего бизнеса</h2><p>Искусственный интеллект и цифровые технологии для повседневных задач.</p></header><div class="offerings-grid"><details class="offering-card offering-card--blue" id="solution-avito">
- <summary aria-labelledby="offering-title-avito" aria-describedby="offering-desc-avito">
-  <span class="offering-icon" aria-hidden="true"><img src="Images/solution-avito-lavender.webp" width="112" height="112" alt="" loading="lazy" decoding="async" /></span>
-  <span class="offering-overview"><span class="offering-label">ПРОДАЖИ</span><span class="offering-title" id="offering-title-avito">ИИ для Авито</span><span class="offering-description" id="offering-desc-avito">Самостоятельно ведёт аккаунт на Авито и общается с покупателями.</span><span class="offering-more"><span class="when-closed">Подробнее</span><span class="when-open">Свернуть</span><i aria-hidden="true">↗</i></span></span>
- </summary><div class="offering-body"><p>ИИ-помощник для работы с объявлениями и покупателями.</p><ul><li>Самостоятельно ведёт аккаунт на Авито: генерирует изображения и публикует объявления. Следит за ценами и предложениями конкурентов, анализирует качество и результаты каждого объявления.</li><li>Готовит описания объявлений по информации о товарах и услугах.</li><li>Сам ведёт переписку с покупателями, отвечает на вопросы о товарах и услугах и уточняет детали заказа.</li><li>Собирает и передаёт обращения при доступности подключения.</li></ul><div class="solution-outcome"><span>РЕЗУЛЬТАТ</span><p>Меньше ручной работы, быстрее обработка обращений.</p></div><button type="button" class="solution-cta" data-cw-start data-contact-topic="ИИ для работы с Авито">Обсудить это решение <span aria-hidden="true">↗</span></button></div></details>
-<details class="offering-card offering-card--violet" id="solution-smm">
- <summary aria-labelledby="offering-title-smm" aria-describedby="offering-desc-smm">
-  <span class="offering-icon" aria-hidden="true"><img src="Images/direction-chat.webp" width="112" height="112" alt="" loading="lazy" decoding="async" /></span>
-  <span class="offering-overview"><span class="offering-label">КОНТЕНТ</span><span class="offering-title" id="offering-title-smm">Контент и соцсети</span><span class="offering-description" id="offering-desc-smm">Тексты, изображения и публикации без ежедневной рутины.</span><span class="offering-more"><span class="when-closed">Подробнее</span><span class="when-open">Свернуть</span><i aria-hidden="true">↗</i></span></span>
- </summary><div class="offering-body"><p>Создание контента для соцсетей, рекламы и сайта - от идеи до публикации.</p><ul><li>Контент-план и тексты на основе задач бизнеса и базы знаний.</li><li>Генерация иллюстраций, рекламных материалов и карточек товаров в единой стилистике.</li><li>Проверка и публикация материалов после согласования в подключённых каналах.</li></ul><div class="solution-outcome"><span>РЕЗУЛЬТАТ</span><p>Регулярный контент и визуальные материалы с меньшими затратами времени на подготовку.</p></div><button type="button" class="solution-cta" data-cw-start data-contact-topic="Контент и соцсети">Обсудить это решение <span aria-hidden="true">↗</span></button></div></details>
-<details class="offering-card offering-card--blue" id="solution-sales">
- <summary aria-labelledby="offering-title-sales" aria-describedby="offering-desc-sales">
-  <span class="offering-icon" aria-hidden="true"><img src="Images/solution-sales-lavender.webp" width="112" height="112" alt="" loading="lazy" decoding="async" /></span>
-  <span class="offering-overview"><span class="offering-label">ПРОДАЖИ</span><span class="offering-title" id="offering-title-sales">ИИ-менеджер по продажам</span><span class="offering-description" id="offering-desc-sales">Консультации клиентов и обработка заявок 24/7.</span><span class="offering-more"><span class="when-closed">Подробнее</span><span class="when-open">Свернуть</span><i aria-hidden="true">↗</i></span></span>
- </summary><div class="offering-body"><p>От первого обращения до задачи в CRM.</p><ul><li>Отвечает на типовые и сложные вопросы, уточняет потребности клиента.</li><li>Фиксирует обращения из подключённых каналов в CRM.</li><li>Создаёт задачи и напоминает менеджерам о следующих действиях.</li></ul><div class="solution-outcome"><span>РЕЗУЛЬТАТ</span><p>Быстрее обработка заявок, меньше потерянных обращений.</p></div><button type="button" class="solution-cta" data-cw-start data-contact-topic="ИИ-менеджер по продажам">Обсудить это решение <span aria-hidden="true">↗</span></button></div></details>
-<details class="offering-card offering-card--violet" id="solution-executive">
- <summary aria-labelledby="offering-title-executive" aria-describedby="offering-desc-executive">
-  <span class="offering-icon" aria-hidden="true"><img src="Images/solution-executive-lavender.webp" width="112" height="112" alt="" loading="lazy" decoding="async" /></span>
-  <span class="offering-overview"><span class="offering-label">УПРАВЛЕНИЕ И КОМАНДА</span><span class="offering-title" id="offering-title-executive">ИИ-помощники</span><span class="offering-description" id="offering-desc-executive">Аналитика для руководителя и знания компании для сотрудников.</span><span class="offering-more"><span class="when-closed">Подробнее</span><span class="when-open">Свернуть</span><i aria-hidden="true">↗</i></span></span>
- </summary><div class="offering-body"><p>Помощники для управления бизнесом и решения ежедневных задач команды.</p><ul><li>Сбор доступных данных из CRM, 1С и таблиц, подготовка управленческих сводок.</li><li>Поиск по документам, инструкциям и регламентам, ответы с указанием источников.</li><li>Уведомления об отклонениях, напоминания о задачах и помощь в типовых рабочих вопросах.</li></ul><div class="solution-outcome"><span>РЕЗУЛЬТАТ</span><p>Руководитель быстрее получает показатели, сотрудники - нужные знания и ответы.</p></div><button type="button" class="solution-cta" data-cw-start data-contact-topic="ИИ-помощники">Обсудить это решение <span aria-hidden="true">↗</span></button></div></details>
-<details class="offering-card offering-card--blue" id="solution-web">
- <summary aria-labelledby="offering-title-web" aria-describedby="offering-desc-web">
-  <span class="offering-icon" aria-hidden="true"><img src="Images/direction-ai.webp" width="112" height="112" alt="" loading="lazy" decoding="async" /></span>
-  <span class="offering-overview"><span class="offering-label">РАЗРАБОТКА</span><span class="offering-title" id="offering-title-web">Сайты нового поколения</span><span class="offering-description" id="offering-desc-web">Современные сайты с интеграцией ИИ и бизнес-сервисов.</span><span class="offering-more"><span class="when-closed">Подробнее</span><span class="when-open">Свернуть</span><i aria-hidden="true">↗</i></span></span>
- </summary><div class="offering-body"><p>Сайт, который помогает клиентам и участвует в работе бизнеса.</p><ul><li>Современный интерфейс и удобные пользовательские сценарии.</li><li>Интеграция ИИ-консультанта, форм заявок и CRM.</li><li>Разработка личных кабинетов и клиентских сервисов.</li></ul><div class="solution-outcome"><span>РЕЗУЛЬТАТ</span><p>Цифровая точка входа для клиентов: от знакомства с компанией до получения услуги.</p></div><button type="button" class="solution-cta" data-cw-start data-contact-topic="Сайты нового поколения">Обсудить это решение <span aria-hidden="true">↗</span></button></div></details>
-<details class="offering-card offering-card--blue" id="solution-bots">
- <summary aria-labelledby="offering-title-bots" aria-describedby="offering-desc-bots">
-  <span class="offering-icon" aria-hidden="true"><img src="Images/solution-bots-lavender.webp" width="112" height="112" alt="" loading="lazy" decoding="async" /></span>
-  <span class="offering-overview"><span class="offering-label">КЛИЕНТСКИЙ СЕРВИС</span><span class="offering-title" id="offering-title-bots">Бизнес в мессенджерах</span><span class="offering-description" id="offering-desc-bots">Боты и приложения для телеграма и макса.</span><span class="offering-more"><span class="when-closed">Подробнее</span><span class="when-open">Свернуть</span><i aria-hidden="true">↗</i></span></span>
- </summary><div class="offering-body"><p>Продажи и обслуживание в привычных мессенджерах.</p><ul><li>Онлайн-запись, заказы и поддержка.</li><li>Уведомления, подписки и доступные платёжные интеграции.</li><li>Интеграция с внутренними системами компании.</li></ul><div class="solution-outcome"><span>РЕЗУЛЬТАТ</span><p>Удобный сервис без лишних переходов между приложениями.</p></div><button type="button" class="solution-cta" data-cw-start data-contact-topic="Боты и мини-приложения">Обсудить это решение <span aria-hidden="true">↗</span></button></div></details>
-<details class="offering-card offering-card--blue" id="solution-automation">
- <summary aria-labelledby="offering-title-automation" aria-describedby="offering-desc-automation">
-  <span class="offering-icon" aria-hidden="true"><img src="Images/solution-automation-lavender.webp" width="112" height="112" alt="" loading="lazy" decoding="async" /></span>
-  <span class="offering-overview"><span class="offering-label">ПРОЦЕССЫ</span><span class="offering-title" id="offering-title-automation">Автоматизация бизнеса</span><span class="offering-description" id="offering-desc-automation">Рабочие процессы, интеграции и маркетинговая аналитика.</span><span class="offering-more"><span class="when-closed">Подробнее</span><span class="when-open">Свернуть</span><i aria-hidden="true">↗</i></span></span>
- </summary><div class="offering-body"><p>Объединяем системы, автоматизируем рутину и подготовку данных для маркетинга.</p><ul><li>Передача данных между сервисами, подготовка документов, статусов и уведомлений.</li><li>Анализ отзывов и запросов клиентов, сводки по доступным данным рынка, конкурентов и рекламных кампаний.</li><li>Подготовка рекламных гипотез и материалов, передача нестандартных ситуаций ответственным сотрудникам.</li></ul><div class="solution-outcome"><span>РЕЗУЛЬТАТ</span><p>Меньше ручных операций и сбора данных, больше времени на контроль процессов и проверку маркетинговых идей.</p></div><button type="button" class="solution-cta" data-cw-start data-contact-topic="Автоматизация бизнеса">Обсудить это решение <span aria-hidden="true">↗</span></button></div></details>
-<details class="offering-card offering-card--violet" id="solution-custom">
- <summary aria-labelledby="offering-title-custom" aria-describedby="offering-desc-custom">
-  <span class="offering-icon" aria-hidden="true"><img src="Images/direction-chain.webp" width="112" height="112" alt="" loading="lazy" decoding="async" /></span>
-  <span class="offering-overview"><span class="offering-label">РАЗРАБОТКА</span><span class="offering-title" id="offering-title-custom">Индивидуальная разработка</span><span class="offering-description" id="offering-desc-custom">От вашей идеи до работающего продукта.</span><span class="offering-more"><span class="when-closed">Подробнее</span><span class="when-open">Свернуть</span><i aria-hidden="true">↗</i></span></span>
- </summary><div class="offering-body"><p>Цифровой продукт под вашу идею и задачи.</p><ul><li>Проектирование платформ, личных кабинетов и внутренних сервисов.</li><li>Разработка интерфейса, серверной логики и интеграций.</li><li>Запуск первой версии и развитие по обратной связи.</li></ul><div class="solution-outcome"><span>РЕЗУЛЬТАТ</span><p>Рабочий продукт под ваши процессы с согласованным составом функций.</p></div><button type="button" class="solution-cta" data-cw-start data-contact-topic="Индивидуальная разработка">Обсудить это решение <span aria-hidden="true">↗</span></button></div></details>
-</div></div></section>
+      <section class="section solutions-premium" id="direction" aria-labelledby="solutions-title">
+        <div class="container">
+          <header class="solutions-heading">
+            <p class="commercial-eyebrow">РЕШЕНИЯ D-ART</p>
+            <h2 id="solutions-title">Что можно автоматизировать</h2>
+            <p>Выберите задачу и посмотрите, как её можно решить.</p>
+          </header>
+          <div class="offerings-grid">
+            <details class="offering-card" id="solution-avito">
+              <summary aria-labelledby="offering-title-avito" aria-describedby="offering-desc-avito">
+                <span class="offering-icon" aria-hidden="true"><img src="Images/solution-avito-lavender.webp" width="112" height="112" alt="" loading="lazy" decoding="async" /></span>
+                <span class="offering-overview">
+                  <span class="offering-label">ПРОДАЖИ</span>
+                  <span class="offering-title" id="offering-title-avito">ИИ-помощник для Авито</span>
+                  <span class="offering-description" id="offering-desc-avito">Готовит объявления и отвечает покупателям, пока вы заняты заказами.</span>
+                  <span class="offering-more"><span class="when-closed">Как это работает</span><span class="when-open">Свернуть</span><i aria-hidden="true">↓</i></span>
+                </span>
+              </summary>
+              <div class="offering-body">
+                <p>Вы добавляете товар. Помощник готовит карточку и берёт на себя первые вопросы покупателей.</p>
+                <ul><li>Создаёт описание и изображения по данным о товаре.</li><li>Сравнивает цены и отслеживает отклик на объявления.</li><li>Уточняет детали заказа и передаёт обращение менеджеру.</li></ul>
+                <div class="solution-outcome"><span>РЕЗУЛЬТАТ</span><p>У менеджера уже есть запрос покупателя и детали заказа. Подключение публикаций и переписки зависит от возможностей аккаунта.</p></div>
+                <button type="button" class="solution-cta" data-cw-start data-contact-topic="ИИ-помощник для Авито">Обсудить внедрение <span aria-hidden="true">↗</span></button>
+              </div>
+            </details>
+            <details class="offering-card" id="solution-smm">
+              <summary aria-labelledby="offering-title-smm" aria-describedby="offering-desc-smm">
+                <span class="offering-icon" aria-hidden="true"><img src="Images/solution-marketing-lavender.webp" width="112" height="112" alt="" loading="lazy" decoding="async" /></span>
+                <span class="offering-overview">
+                  <span class="offering-label">МАРКЕТИНГ</span>
+                  <span class="offering-title" id="offering-title-smm">Автоматизация соцсетей</span>
+                  <span class="offering-description" id="offering-desc-smm">Планирует публикации, пишет тексты и создаёт иллюстрации в вашем стиле.</span>
+                  <span class="offering-more"><span class="when-closed">Как это работает</span><span class="when-open">Свернуть</span><i aria-hidden="true">↓</i></span>
+                </span>
+              </summary>
+              <div class="offering-body">
+                <p>Вы задаёте темы и добавляете материалы о компании.</p>
+                <ul><li>ИИ собирает контент-план и готовит посты.</li><li>Редактор проверяет текст по базе знаний.</li><li>После вашего согласования посты выходят в подключённых каналах.</li></ul>
+                <div class="solution-outcome"><span>РЕЗУЛЬТАТ</span><p>У команды есть план публикаций и готовые материалы. Вы решаете, что выйдет в эфир.</p></div>
+                <button type="button" class="solution-cta" data-cw-start data-contact-topic="Автоматизация соцсетей">Обсудить внедрение <span aria-hidden="true">↗</span></button>
+                <a class="case-jump" href="#case-smm">Пример проекта ↓</a>
+              </div>
+            </details>
+            <details class="offering-card" id="solution-sales">
+              <summary aria-labelledby="offering-title-sales" aria-describedby="offering-desc-sales">
+                <span class="offering-icon" aria-hidden="true"><img src="Images/solution-sales-lavender.webp" width="112" height="112" alt="" loading="lazy" decoding="async" /></span>
+                <span class="offering-overview">
+                  <span class="offering-label">ПРОДАЖИ</span>
+                  <span class="offering-title" id="offering-title-sales">ИИ-менеджер по продажам</span>
+                  <span class="offering-description" id="offering-desc-sales">Консультирует клиентов круглосуточно и сохраняет заявки в CRM.</span>
+                  <span class="offering-more"><span class="when-closed">Как это работает</span><span class="when-open">Свернуть</span><i aria-hidden="true">↓</i></span>
+                </span>
+              </summary>
+              <div class="offering-body">
+                <p>Клиент пишет вечером, когда менеджеры уже закончили работу.</p>
+                <ul><li>ИИ отвечает по вашему каталогу и уточняет потребности.</li><li>Собирает контакты и создаёт задачу в CRM.</li><li>Передаёт сложные вопросы сотруднику.</li></ul>
+                <div class="solution-outcome"><span>РЕЗУЛЬТАТ</span><p>Клиент сразу получает ответ. Утром менеджер видит заявку и историю разговора.</p></div>
+                <button type="button" class="solution-cta" data-cw-start data-contact-topic="ИИ-менеджер по продажам">Обсудить внедрение <span aria-hidden="true">↗</span></button>
+              </div>
+            </details>
+            <details class="offering-card" id="solution-executive">
+              <summary aria-labelledby="offering-title-executive" aria-describedby="offering-desc-executive">
+                <span class="offering-icon" aria-hidden="true"><img src="Images/solution-executive-lavender.webp" width="112" height="112" alt="" loading="lazy" decoding="async" /></span>
+                <span class="offering-overview">
+                  <span class="offering-label">КОМАНДА</span>
+                  <span class="offering-title" id="offering-title-executive">ИИ для сотрудников и руководителей</span>
+                  <span class="offering-description" id="offering-desc-executive">Находит ответы в документах и собирает сводки из CRM, 1С и таблиц.</span>
+                  <span class="offering-more"><span class="when-closed">Как это работает</span><span class="when-open">Свернуть</span><i aria-hidden="true">↓</i></span>
+                </span>
+              </summary>
+              <div class="offering-body">
+                <p>Сотруднику нужна инструкция, а руководителю - сводка продаж за неделю.</p>
+                <ul><li>Помощник ищет ответ в регламентах и показывает источник.</li><li>Собирает показатели из подключённых систем.</li><li>Сообщает об отклонениях от заданных значений.</li></ul>
+                <div class="solution-outcome"><span>РЕЗУЛЬТАТ</span><p>Команда быстрее находит нужные сведения, а руководитель получает отчёт без ручной сверки таблиц.</p></div>
+                <button type="button" class="solution-cta" data-cw-start data-contact-topic="ИИ для сотрудников и руководителей">Обсудить внедрение <span aria-hidden="true">↗</span></button>
+                <a class="case-jump" href="#case-hotel">Пример проекта ↓</a>
+              </div>
+            </details>
+            <details class="offering-card" id="solution-web">
+              <summary aria-labelledby="offering-title-web" aria-describedby="offering-desc-web">
+                <span class="offering-icon" aria-hidden="true"><img src="Images/direction-web.webp" width="112" height="112" alt="" loading="lazy" decoding="async" /></span>
+                <span class="offering-overview">
+                  <span class="offering-label">РАЗРАБОТКА</span>
+                  <span class="offering-title" id="offering-title-web">Сайты с ИИ и интеграциями</span>
+                  <span class="offering-description" id="offering-desc-web">Помогают выбрать услугу, записаться и оставить заявку на сайте.</span>
+                  <span class="offering-more"><span class="when-closed">Как это работает</span><span class="when-open">Свернуть</span><i aria-hidden="true">↓</i></span>
+                </span>
+              </summary>
+              <div class="offering-body">
+                <p>Посетитель изучает услуги и хочет уточнить условия перед заказом.</p>
+                <ul><li>Проектируем страницы и путь от вопроса до заявки.</li><li>Подключаем консультанта, формы и CRM.</li><li>При необходимости создаём личный кабинет.</li></ul>
+                <div class="solution-outcome"><span>РЕЗУЛЬТАТ</span><p>Клиент оформляет заявку на сайте, а менеджер получает её в привычной системе.</p></div>
+                <button type="button" class="solution-cta" data-cw-start data-contact-topic="Сайты с ИИ и интеграциями">Обсудить внедрение <span aria-hidden="true">↗</span></button>
+                <a class="case-jump" href="#case-space">Пример проекта ↓</a>
+              </div>
+            </details>
+            <details class="offering-card" id="solution-bots">
+              <summary aria-labelledby="offering-title-bots" aria-describedby="offering-desc-bots">
+                <span class="offering-icon" aria-hidden="true"><img src="Images/solution-bots-lavender.webp" width="112" height="112" alt="" loading="lazy" decoding="async" /></span>
+                <span class="offering-overview">
+                  <span class="offering-label">СЕРВИС</span>
+                  <span class="offering-title" id="offering-title-bots">Боты и мини-приложения</span>
+                  <span class="offering-description" id="offering-desc-bots">Принимают заказы и записывают клиентов в Telegram и MAX.</span>
+                  <span class="offering-more"><span class="when-closed">Как это работает</span><span class="when-open">Свернуть</span><i aria-hidden="true">↓</i></span>
+                </span>
+              </summary>
+              <div class="offering-body">
+                <p>Клиент хочет записаться на услугу прямо в переписке.</p>
+                <ul><li>Бот показывает свободное время и подтверждает запись.</li><li>Отправляет напоминание о визите.</li><li>Передаёт данные в вашу систему и при необходимости подключает оплату.</li></ul>
+                <div class="solution-outcome"><span>РЕЗУЛЬТАТ</span><p>Клиент управляет записью в мессенджере. Администратор видит изменения в расписании.</p></div>
+                <button type="button" class="solution-cta" data-cw-start data-contact-topic="Боты и мини-приложения">Обсудить внедрение <span aria-hidden="true">↗</span></button>
+                <a class="case-jump" href="#case-generator">Пример проекта ↓</a>
+              </div>
+            </details>
+            <details class="offering-card" id="solution-automation">
+              <summary aria-labelledby="offering-title-automation" aria-describedby="offering-desc-automation">
+                <span class="offering-icon" aria-hidden="true"><img src="Images/solution-automation-lavender.webp" width="112" height="112" alt="" loading="lazy" decoding="async" /></span>
+                <span class="offering-overview">
+                  <span class="offering-label">ПРОЦЕССЫ</span>
+                  <span class="offering-title" id="offering-title-automation">Автоматизация бизнес-процессов</span>
+                  <span class="offering-description" id="offering-desc-automation">Связываем CRM, 1С и таблицы, чтобы данные не приходилось переносить вручную.</span>
+                  <span class="offering-more"><span class="when-closed">Как это работает</span><span class="when-open">Свернуть</span><i aria-hidden="true">↓</i></span>
+                </span>
+              </summary>
+              <div class="offering-body">
+                <p>Менеджер меняет статус заказа в CRM. Дальше система действует по вашим правилам.</p>
+                <ul><li>Передаёт данные в подключённые сервисы.</li><li>Формирует документы и отправляет уведомления.</li><li>Направляет исключения ответственному сотруднику.</li></ul>
+                <div class="solution-outcome"><span>РЕЗУЛЬТАТ</span><p>Один ввод данных запускает всю цепочку действий. Команда контролирует только те случаи, где нужно решение человека.</p></div>
+                <button type="button" class="solution-cta" data-cw-start data-contact-topic="Автоматизация бизнес-процессов">Обсудить внедрение <span aria-hidden="true">↗</span></button>
+              </div>
+            </details>
+            <details class="offering-card" id="solution-custom">
+              <summary aria-labelledby="offering-title-custom" aria-describedby="offering-desc-custom">
+                <span class="offering-icon" aria-hidden="true"><img src="Images/direction-chain.webp" width="112" height="112" alt="" loading="lazy" decoding="async" /></span>
+                <span class="offering-overview">
+                  <span class="offering-label">РАЗРАБОТКА</span>
+                  <span class="offering-title" id="offering-title-custom">Разработка цифровых продуктов</span>
+                  <span class="offering-description" id="offering-desc-custom">Создаём платформы, личные кабинеты и внутренние сервисы под ваши процессы.</span>
+                  <span class="offering-more"><span class="when-closed">Как это работает</span><span class="when-open">Свернуть</span><i aria-hidden="true">↓</i></span>
+                </span>
+              </summary>
+              <div class="offering-body">
+                <p>У вас есть идея сервиса, и вы хотите проверить её на первых пользователях.</p>
+                <ul><li>Определяем ключевой сценарий и функции первой версии.</li><li>Создаём интерфейс, серверную часть и интеграции.</li><li>Запускаем продукт и собираем обратную связь.</li></ul>
+                <div class="solution-outcome"><span>РЕЗУЛЬТАТ</span><p>Вы получаете рабочую версию и можете планировать развитие по отзывам пользователей.</p></div>
+                <button type="button" class="solution-cta" data-cw-start data-contact-topic="Разработка цифровых продуктов">Обсудить внедрение <span aria-hidden="true">↗</span></button>
+                <a class="case-jump" href="#case-space">Пример проекта ↓</a>
+              </div>
+            </details>
+          </div>
+          <div class="bespoke">
+            <div><h3>У вас другая задача?</h3><p>Расскажите, что отнимает время у команды. Вместе найдём подход к автоматизации.</p></div>
+            <button class="action" data-cw-start>Описать задачу ↗</button>
+          </div>
+        </div>
+      </section>
 
-<section class="section section-split page-section" id="work" data-work-cards-reveal data-premium-projects>
+      <section class="section section-split page-section" id="work" data-work-cards-reveal data-premium-projects>
         <div class="container">
           <header class="section-header">
-            <h2>Продукты и проекты</h2>
+            <h2>Что мы уже создали</h2>
             <p class="section-lead">
-              Собственные разработки и практические решения на базе ИИ.
+            От поиска по технической документации до выпуска постов в Telegram.
             </p>
           </header>
 
-          <article class="case-card case-card--featured glass hover-lift">
+          <article id="case-hotel" class="hotel-project" aria-labelledby="hotel-project-title">
+            <div class="hotel-project__copy">
+              <span class="case-tag">КОРПОРАТИВНЫЙ ИИ</span>
+              <h3 id="hotel-project-title">База знаний для 1С:Отель</h3>
+              <p>Специалисту нужно быстро разобраться в настройках программы во время консультации.</p>
+              <p>Мы связали ИИ-помощника с технической документацией 1С:Отель. Сотрудник задаёт вопрос своими словами и получает ответ по нужному разделу инструкции.</p>
+              <button class="action" data-cw-start data-contact-topic="База знаний для компании">Обсудить базу знаний ↗</button>
+            </div>
+            <div class="hotel-project__art" aria-hidden="true">
+              <img src="Images/project-hotel-knowledge.webp" alt="" width="1200" height="800" loading="lazy" decoding="async" />
+              <span>ДОКУМЕНТАЦИЯ → ЗНАНИЯ → РЕШЕНИЯ</span>
+            </div>
+          </article>
+          <div class="product-launches">
+            <article id="case-smm" class="product-launch product-launch--smm">
+              <div class="product-launch-copy">
+                <span class="commercial-eyebrow">КОНТЕНТ И КОММУНИКАЦИИ</span>
+                <h3>AI SMM для соцсетей</h3>
+                <p>Система составляет контент-план, пишет посты по базе знаний и создаёт изображения. ИИ-редактор проверяет текст перед согласованием.</p>
+                <p>Так мы ведём Telegram-канал «Пространства».</p>
+                <span class="product-focus">Публикация после согласования</span>
+                <a class="product-link" href="https://t.me/ProstranstvoPW" target="_blank" rel="noopener noreferrer">Смотреть публикации <span aria-hidden="true">↗</span></a>
+              </div>
+              <div class="product-launch-art" aria-hidden="true">
+                <span class="product-monogram">SMM<span>AI</span></span>
+                <img src="Images/direction-chat.webp" width="300" height="300" alt="" loading="lazy" />
+              </div>
+            </article>
+            <article id="case-generator" class="product-launch product-launch--images">
+              <div class="product-launch-copy">
+                <span class="commercial-eyebrow">ВИЗУАЛЬНЫЙ КОНТЕНТ</span>
+                <h3>ИИ-генератор изображений</h3>
+                <p>Бот превращает текстовое описание в иллюстрацию.</p>
+                <p>Опишите товар, фон и стиль, чтобы получить визуал для карточки товара, рекламы или поста.</p>
+                <span class="product-focus">Доступен в Telegram</span>
+                <a class="product-link" href="https://t.me/Ai1_Image_creator_bot" target="_blank" rel="noopener noreferrer">Попробовать генератор <span aria-hidden="true">↗</span></a>
+              </div>
+              <div class="product-launch-art" aria-hidden="true">
+                <span class="product-monogram">ART<span>AI</span></span>
+                <img src="Images/direction-web.webp" width="300" height="300" alt="" loading="lazy" />
+              </div>
+            </article>
+          </div>
+          <article id="case-space" class="case-card case-card--featured glass hover-lift">
             <div class="case-card__content">
-              <span class="case-tag">ИИ · телеграм · макс</span>
+              <span class="case-tag">ПЛАТФОРМА · TELEGRAM · MAX</span>
               <h3>Пространство</h3>
-              <p>Экосистема ИИ-инструментов для самопознания: Собеседник, Нумеролог, Таролог и Астролог.</p>
-              <p>Платформа разработана с нуля: сайт с более чем 150 страницами, ИИ-модули, базы знаний, приложения для телеграма и макса, система платежей и персональные сценарии.</p>
+              <p>Платформа для самопознания с персональными ИИ-консультантами.</p>
+              <p>Создали сайт с более чем 150 страницами, базы знаний и приложения для Telegram и MAX. Подключили платежи и настроили персональные сценарии общения с ИИ.</p>
               <div class="case-actions">
                 <a href="https://prostranstvo.pw" class="project-cta" target="_blank" rel="noopener noreferrer">Посмотреть проект <span aria-hidden="true">↗</span></a>
               </div>
@@ -215,82 +381,105 @@
                   decoding="async"
                 />
               </div>
-              <span>Собственный продукт · ИИ · телеграм · макс</span>
+              <span>Собственный продукт · ИИ · Telegram · MAX</span>
             </div>
           </article>
-
-          <div class="product-launches"><article class="product-launch product-launch--smm"><div class="product-launch-copy"><span class="commercial-eyebrow">КОНТЕНТ И КОММУНИКАЦИИ</span><h3>AI SMM - автоматизация соцсетей</h3><p>Система полного цикла: контент-план, тексты на основе базы знаний, генерация изображений, проверка ИИ-редактором и публикация после согласования.</p><p>Используется для ведения канала проекта «Пространство».</p><span class="product-focus">Контент-план · База знаний · Тексты и изображения · ИИ-редактор · Публикация</span><a class="product-link" href="https://t.me/ProstranstvoPW" target="_blank" rel="noopener noreferrer">Посмотреть результат работы <span aria-hidden="true">↗</span></a></div><div class="product-launch-art" aria-hidden="true"><span class="product-monogram">SMM<span>AI</span></span><img src="Images/direction-chat.webp" width="300" height="300" alt="" loading="lazy" /></div></article><article class="product-launch product-launch--images"><div class="product-launch-copy"><span class="commercial-eyebrow">ВИЗУАЛЬНЫЙ КОНТЕНТ</span><h3>ИИ-генератор изображений</h3><p>Генерация изображений по текстовому описанию в телеграме.</p><p>Рекламные материалы, иллюстрации, карточки товаров, художественные изображения и контент для соцсетей.</p><span class="product-focus">Генеративный ИИ · Визуальный контент · Бот в телеграме</span><a class="product-link" href="https://t.me/Ai1_Image_creator_bot" target="_blank" rel="noopener noreferrer">Попробовать генератор <span aria-hidden="true">↗</span></a></div><div class="product-launch-art" aria-hidden="true"><span class="product-monogram">ART<span>AI</span></span><img src="Images/direction-web.webp" width="300" height="300" alt="" loading="lazy" /></div></article></div>
-
-          <article class="hotel-project" aria-labelledby="hotel-project-title">
-            <div class="hotel-project__copy">
-              <span class="case-tag">КОРПОРАТИВНЫЙ ИИ · RAG</span>
-              <h3 id="hotel-project-title">Интеллектуальная база знаний для 1С:Отель</h3>
-              <p>ИИ-система поиска информации и консультаций на основе технической документации 1С:Отель.</p>
-              <p>Находит нужную информацию, отвечает на сложные вопросы с опорой на документацию и помогает специалистам в повседневной работе.</p>
-              <div class="hotel-project__features" aria-label="Возможности системы"><span>Поиск по документации</span><span>Ответы на сложные вопросы</span><span>Помощь специалистам</span></div>
-            </div>
-            <div class="hotel-project__art" aria-hidden="true">
-              <img src="Images/project-hotel-knowledge.webp" alt="" width="1200" height="800" loading="lazy" decoding="async" />
-              <span>ДОКУМЕНТАЦИЯ → ЗНАНИЯ → РЕШЕНИЯ</span>
-            </div>
-          </article>
-          
-
-
         </div>
       </section>
 
-<section class="section process-premium" id="process" aria-labelledby="process-heading">
+      <section class="section" id="pricing" aria-labelledby="price-title">
+        <div class="container">
+          <div class="price-intro">
+            <h2 id="price-title">Стоимость решений</h2>
+            <p>От персонального помощника до комплексной системы для бизнеса.</p>
+          </div>
+          <ul class="rates">
+            <li>
+              <h3>Чат-боты и простые ИИ-решения</h3>
+              <p>Боты для Telegram и MAX, онлайн-консультанты и приём заявок.</p>
+              <strong>от 20 000 ₽</strong>
+            </li>
+            <li>
+              <h3>Сайты и лендинги</h3>
+              <p>Индивидуальный дизайн, адаптация для телефонов и подключение сервисов.</p>
+              <strong>от 30 000 ₽</strong>
+            </li>
+            <li>
+              <h3>ИИ для соцсетей и SMM</h3>
+              <p>Контент-план, тексты, иллюстрации и автоматическая публикация после согласования.</p>
+              <strong>от 40 000 ₽</strong>
+            </li>
+            <li>
+              <h3>ИИ-ассистенты</h3>
+              <p>Помощники с собственной базой знаний для вас или вашей команды.</p>
+              <strong>от 50 000 ₽</strong>
+            </li>
+            <li>
+              <h3>ИИ-агенты и автоматизация бизнеса</h3>
+              <p>Автоматизация рабочих процессов и обмен данными между CRM, 1С и другими системами.</p>
+              <strong>от 100 000 ₽</strong>
+            </li>
+          </ul>
+          <p class="price-note">Итоговая стоимость зависит от набора функций и сложности проекта. Разработку платформ и сервисов на заказ оцениваем отдельно.</p>
+          <button class="action" data-cw-start data-contact-topic="Оценка стоимости и сроков">Получить оценку проекта ↗</button>
+        </div>
+      </section>
+      <section class="section process-premium" id="process" aria-labelledby="process-heading">
         <div class="container">
           <header class="process-heading">
             <p class="process-eyebrow">ЭТАПЫ РАЗРАБОТКИ</p>
-            <h2 id="process-heading">От идеи до работающей системы</h2>
-            <p>Полный цикл разработки: анализ, проектирование, реализация, внедрение и поддержка.</p>
+            <h2 id="process-heading">Как проходит работа над проектом</h2>
+            <p>От первого разговора до запуска и поддержки. На каждом этапе вы видите, что готово и что предстоит решить.</p>
           </header>
           <div class="process-panel" data-process-panel>
             <div class="process-slides">
               <div class="process-slide" id="process-stage-0" role="tabpanel" aria-labelledby="process-tab-0">
                 <div class="process-copy">
                   <span class="process-step-count">ЭТАП 01 / 05</span>
-                  <h3>Анализ</h3>
-                  <p>Изучение задачи, текущих процессов и возможностей применения ИИ.</p>
-                  <ul><li>Анализ процессов и инструментов.</li><li>Проверка данных и возможностей интеграции.</li><li>Согласование целей и критериев результата.</li></ul><p class="process-deliverable"><strong>Результат:</strong> Согласованная задача и критерии результата.</p>
+                  <h3>Разбираем задачу</h3>
+                  <p>Вы рассказываете, как решаете задачу сейчас.</p>
+                  <ul><li>Определяем, где теряется время.</li><li>Проверяем данные и доступные интеграции.</li><li>Договариваемся, как измерить успех.</li></ul>
+                  <p class="process-deliverable"><strong>Результат</strong><br> Вы знаете, что можно автоматизировать и какие есть ограничения.</p>
                 </div>
                 <div class="process-art" aria-hidden="true"><img src="Images/process-1.webp" width="512" height="512" alt="" loading="lazy" decoding="async" /></div>
               </div>
               <div class="process-slide" id="process-stage-1" role="tabpanel" aria-labelledby="process-tab-1" hidden>
                 <div class="process-copy">
                   <span class="process-step-count">ЭТАП 02 / 05</span>
-                  <h3>Архитектура</h3>
-                  <p>Проектирование системы, источников данных, интеграций и точек контроля.</p>
-                  <ul><li>Описание архитектуры и сценариев работы.</li><li>Планирование интеграций с системами и базами данных.</li><li>Учёт безопасности данных и масштабирования.</li></ul><p class="process-deliverable"><strong>Результат:</strong> Архитектура и состав первой версии.</p>
+                  <h3>Проектируем решение</h3>
+                  <p>Вместе выбираем функции для первой версии.</p>
+                  <ul><li>Описываем путь пользователя.</li><li>Выбираем сервисы и точки контроля.</li><li>Оцениваем объём работ.</li></ul>
+                  <p class="process-deliverable"><strong>Результат</strong><br> Согласованы функции, бюджет и сроки.</p>
                 </div>
                 <div class="process-art" aria-hidden="true"><img src="Images/process-2.webp" width="512" height="512" alt="" loading="lazy" decoding="async" /></div>
               </div>
               <div class="process-slide" id="process-stage-2" role="tabpanel" aria-labelledby="process-tab-2" hidden>
                 <div class="process-copy">
                   <span class="process-step-count">ЭТАП 03 / 05</span>
-                  <h3>Разработка</h3>
-                  <p>Создание рабочей версии, подключение сервисов и проверка на ваших задачах.</p>
-                  <ul><li>Реализация ключевых функций.</li><li>Настройка ИИ-помощников и автоматизации.</li><li>Проверка качества ответов ИИ и стабильности работы.</li></ul><p class="process-deliverable"><strong>Результат:</strong> Рабочая версия для проверки на ваших сценариях.</p>
+                  <h3>Создаём первую версию</h3>
+                  <p>Показываем, как продукт справляется с вашими примерами.</p>
+                  <ul><li>Собираем интерфейс и подключаем сервисы.</li><li>Проверяем типовые и сложные ситуации.</li><li>Вносим правки по вашим замечаниям.</li></ul>
+                  <p class="process-deliverable"><strong>Результат</strong><br> Вы можете самостоятельно протестировать рабочую версию.</p>
                 </div>
                 <div class="process-art" aria-hidden="true"><img src="Images/process-3.webp" width="512" height="512" alt="" loading="lazy" decoding="async" /></div>
               </div>
               <div class="process-slide" id="process-stage-3" role="tabpanel" aria-labelledby="process-tab-3" hidden>
                 <div class="process-copy">
                   <span class="process-step-count">ЭТАП 04 / 05</span>
-                  <h3>Внедрение</h3>
-                  <p>Запуск решения, проверка интеграций и подготовка пользователей к работе.</p>
-                  <ul><li>Подключение необходимых систем.</li><li>Финальное тестирование.</li><li>Запуск и обучение пользователей.</li></ul><p class="process-deliverable"><strong>Результат:</strong> Готовая к использованию система.</p>
+                  <h3>Подключаем и запускаем</h3>
+                  <p>Готовим команду к работе с новым инструментом.</p>
+                  <ul><li>Настраиваем доступы и интеграции.</li><li>Проверяем полный путь клиента.</li><li>Показываем сотрудникам, как пользоваться системой.</li></ul>
+                  <p class="process-deliverable"><strong>Результат</strong><br> Сервис запущен, сотрудники знают, как с ним работать.</p>
                 </div>
                 <div class="process-art" aria-hidden="true"><img src="Images/process-4.webp" width="512" height="512" alt="" loading="lazy" decoding="async" /></div>
               </div>
               <div class="process-slide" id="process-stage-4" role="tabpanel" aria-labelledby="process-tab-4" hidden>
                 <div class="process-copy">
                   <span class="process-step-count">ЭТАП 05 / 05</span>
-                  <h3>Поддержка</h3>
-                  <p>Сопровождение и развитие продукта по согласованному плану.</p>
-                  <ul><li>Мониторинг работы и устранение ошибок.</li><li>Повышение качества ИИ и автоматизации.</li><li>Добавление функций по мере появления новых задач.</li></ul><p class="process-deliverable"><strong>Результат:</strong> Согласованный план сопровождения и развития.</p>
+                  <h3>Сопровождаем проект</h3>
+                  <p>По договорённости продолжаем работу после запуска.</p>
+                  <ul><li>Следим за работой системы и исправляем ошибки.</li><li>Уточняем ответы ИИ по обратной связи.</li><li>Добавляем функции по мере роста задач.</li></ul>
+                  <p class="process-deliverable"><strong>Результат</strong><br> Вы получаете поддержку на согласованных условиях или передаёте проект своей команде.</p>
                 </div>
                 <div class="process-art" aria-hidden="true"><img src="Images/process-5.webp" width="512" height="512" alt="" loading="lazy" decoding="async" /></div>
               </div>
@@ -309,18 +498,32 @@
         </div>
       </section>
 
-<section class="section closing-faq" id="faq" aria-labelledby="faq-heading">
+      <section class="section" id="about" aria-labelledby="about-title">
+        <div class="container profile">
+          <div class="profile-heading">
+            <img src="Images/danil-artamonov.webp" width="144" height="144" alt="Данил Артамонов" loading="lazy" decoding="async">
+            <div>
+              <p>Кто стоит за D-Art</p>
+              <h2 id="about-title">Данил Артамонов</h2>
+            </div>
+          </div>
+          <div class="profile-copy">
+            <p>Более 20 лет опыта в ИТ и два высших образования. Работал в финтехе, создавал и развивал цифровые продукты, управлял собственными проектами.</p>
+            <p>Сегодня автор разрабатывает продукты на базе искусственного интеллекта и внедряет ИИ в бизнес-процессы.</p>
+            <p>Лично участвует в каждом проекте - от обсуждения задачи и проработки идеи до разработки и запуска.</p>
+            <p class="profile-goal">Цель D-Art - создавать продукты, которые приносят реальную пользу людям.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section closing-faq" id="faq" aria-labelledby="faq-heading">
         <div class="container closing-faq-layout">
           <header class="closing-faq-heading">
             <p class="closing-eyebrow">ВОПРОСЫ И ОТВЕТЫ</p>
-            <h2 id="faq-heading">Частые вопросы</h2>
-            <p>Стоимость, сроки, разработка <br />и поддержка.</p>
+            <h2 id="faq-heading">Что важно знать перед началом</h2>
+            <p>Сроки, интеграции и поддержка после запуска.</p>
           </header>
           <div class="closing-accordion">
-            <details class="closing-question" name="dart-faq">
-              <summary><span>Сколько стоит разработка?</span><span class="closing-question-toggle" aria-hidden="true"></span></summary>
-              <div class="closing-answer"><p>Стоимость простых ИИ-решений, чат-ботов и онлайн-консультантов для сайта от 20 000 ₽. Разработка сайтов от 30 000 ₽. Стоимость сложных систем и платформ рассчитывается индивидуально.</p></div>
-            </details>
             <details class="closing-question" name="dart-faq">
               <summary><span>Какие сроки разработки?</span><span class="closing-question-toggle" aria-hidden="true"></span></summary>
               <div class="closing-answer"><p>От 2 дней для простых решений, от недели для сайтов и функциональных ботов. Разработка сложных систем и платформ может занимать несколько месяцев и более.</p></div>
@@ -331,7 +534,7 @@
             </details>
             <details class="closing-question" name="dart-faq">
               <summary><span>Можно ли интегрировать ИИ в существующие системы?</span><span class="closing-question-toggle" aria-hidden="true"></span></summary>
-              <div class="closing-answer"><p>Да, при наличии технической возможности обмена данными. Совместимость, права доступа и требования к безопасности проверяются до начала работ.</p></div>
+              <div class="closing-answer"><p>Да, если системы поддерживают обмен данными. До начала работ проверяем совместимость, права доступа и требования к безопасности.</p></div>
             </details>
             <details class="closing-question" name="dart-faq">
               <summary><span>Можно ли начать с небольшого проекта?</span><span class="closing-question-toggle" aria-hidden="true"></span></summary>
@@ -345,35 +548,46 @@
         </div>
       </section>
 
-<section class="section closing-cta" id="cta" aria-labelledby="closing-title">
+      <section class="section closing-cta" id="cta" aria-labelledby="closing-title">
         <div class="container">
           <div class="closing-panel">
-            <p class="closing-eyebrow">ОТ ИДЕИ К РЕШЕНИЮ</p>
-            <h2 id="closing-title">Есть идея или задача?</h2>
-            <p class="closing-description">Расскажите, что хотите создать, улучшить или автоматизировать.</p>
-            <button type="button" class="closing-button" data-cw-start>Обсудить проект <span aria-hidden="true">↗</span></button>
+            <p class="closing-eyebrow">ОБСУЖДЕНИЕ ПРОЕКТА</p>
+            <h2 id="closing-title">Обсудим вашу задачу?</h2>
+            <p class="closing-description">Опишите задачу в нескольких предложениях. Предложим решение и предварительно оценим стоимость и сроки.</p>
+            <button type="button" class="closing-button" data-cw-start>Обсудить задачу <span aria-hidden="true">↗</span></button>
           </div>
         </div>
       </section>
 </main>
 
+    <footer class="site-end">
+      <div class="container">
+        <a class="end-brand" href="#hero"><img src="Images/dart-symbol.png" width="36" height="40" alt="">D-Art</a>
+        <nav aria-label="Навигация в подвале">
+          <a href="#direction">Решения</a><a href="#work">Проекты</a>
+          <a href="#pricing">Стоимость</a><a href="#about">Об авторе</a><a href="#faq">Вопросы</a>
+        </nav>
+        <div><a href="https://t.me/danproj" target="_blank" rel="noopener noreferrer">Telegram ↗</a></div>
+      </div>
+    </footer>
+    <script src="landing.js" defer></script>
 <script src="script.js"></script>
-    <script src="process-premium.js?v=2"></script>
+    <script src="process-premium.js?v=3"></script>
     <dialog class="contact-modal" id="contact-modal" aria-labelledby="contact-modal-title" aria-describedby="contact-modal-description">
       <button type="button" class="contact-modal__close" data-contact-close aria-label="Закрыть">×</button>
-      <h2 id="contact-modal-title">Обсуждение проекта</h2>
-      <p id="contact-modal-description">Выберите удобный способ связи.</p>
+      <h2 id="contact-modal-title">Обсудим задачу?</h2>
+      <p id="contact-modal-description">Расскажите о задаче в нескольких предложениях.</p>
       <a class="contact-modal__action contact-modal__action--telegram" href="https://t.me/danproj" target="_blank" rel="noopener noreferrer">
         <span class="contact-modal__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="m3 10 18-7-4 18-6-6-4 3 1-6Z"/><path d="m8 12 9-6-6 9"/></svg></span>
-        <span><strong>Написать в телеграм</strong></span><span class="contact-modal__arrow" aria-hidden="true">↗</span>
+        <span><strong>Написать в Telegram</strong></span><span class="contact-modal__arrow" aria-hidden="true">↗</span>
       </a>
       <a class="contact-modal__action" href="tel:+79284512046">
         <span class="contact-modal__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="m7 3 3 5-3 2c2 4 3 5 7 7l2-3 5 3c0 3-2 5-5 4C9 19 5 15 3 8 2 5 4 3 7 3Z"/></svg></span>
-        <span><strong>Позвонить</strong></span><span class="contact-modal__arrow" aria-hidden="true">↗</span>
+        <span><strong>Позвонить</strong><small>+7 928 451-20-46</small></span><span class="contact-modal__arrow" aria-hidden="true">↗</span>
       </a>
     </dialog>
     <script src="solutions-premium.js?v=2"></script>
-    <script src="contact-modal.js?v=2"></script>
+    <script src="contact-modal.js?v=5"></script>
     <script src="light-space.js?v=2"></script>
 </body>
 </html>

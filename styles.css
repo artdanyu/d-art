@@ -6,7 +6,7 @@
   --gradient: linear-gradient(135deg, #6ee7f9, #a78bfa, #f472b6);
   --radius-lg: 24px;
   --radius-md: 18px;
-  /* Layered shadows — softer ambient + subtle tint */
+  /* Layered shadows - softer ambient + subtle tint */
   --shadow-soft: 0 12px 35px rgba(15, 23, 42, 0.09);
   --shadow-elevated:
     0 2px 4px rgba(15, 23, 42, 0.04),
@@ -144,7 +144,7 @@ h2 {
     border-color: rgba(255, 255, 255, 0.95);
   }
 
-  /* Cards that ship without .hover-lift — same premium lift */
+  /* Cards that ship without .hover-lift - same premium lift */
   .usecase-card.glass:hover,
   .web3-pillar.glass:hover,
   .web3-chart-card.glass:hover {
@@ -163,7 +163,7 @@ h2 {
   opacity: 0.35;
   z-index: -1;
   pointer-events: none;
-  /* Opacity-only drift — scroll parallax still sets transform inline */
+  /* Opacity-only drift - scroll parallax still sets transform inline */
   animation: orb-breathe 18s ease-in-out infinite alternate;
 }
 
@@ -363,7 +363,7 @@ body.nav-open {
   background: var(--bg);
 }
 
-/* Живой фон без внешнего видео (старая ссылка Coverr — 404) */
+/* Живой фон без внешнего видео (старая ссылка Coverr - 404) */
 .hero::before {
   content: "";
   position: absolute;
@@ -393,7 +393,7 @@ body.nav-open {
   }
 }
 
-/* Оверлей на mesh; canvas со звёздами выше — иначе светлая пелена перекрывает частицы */
+/* Оверлей на mesh; canvas со звёздами выше - иначе светлая пелена перекрывает частицы */
 .hero-overlay {
   position: absolute;
   inset: 0;
@@ -513,7 +513,7 @@ body.nav-open {
   left: 0;
   width: 100%;
   height: 100px;
-  /* Angled band hidden — keeps layout hooks without visible divider noise */
+  /* Angled band hidden - keeps layout hooks without visible divider noise */
   background: transparent;
   opacity: 0;
   pointer-events: none;
@@ -1171,7 +1171,7 @@ body.nav-open {
   white-space: nowrap;
 }
 
-/* AI-страница: один длинный смысловой блок в карточке — перенос строк */
+/* AI-страница: один длинный смысловой блок в карточке - перенос строк */
 .page-ai [data-pipeline-typewriter] .pipeline .pipeline-step {
   white-space: normal;
   overflow-wrap: anywhere;
@@ -1482,7 +1482,7 @@ body.nav-open {
   }
 }
 
-/* Tablet: 768–1024 — home services only: 2-up + centered third */
+/* Tablet: 768–1024 - home services only: 2-up + centered third */
 @media (min-width: 768px) and (max-width: 1023px) {
   .services-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1700,7 +1700,7 @@ body.nav-open {
   margin-right: 0;
 }
 
-/* Hero lead — matches home `.description`: lighter weight, readable body */
+/* Hero lead - matches home `.description`: lighter weight, readable body */
 .page-hero__lead {
   margin-top: 1rem;
   margin-bottom: 2rem;
@@ -1984,7 +1984,7 @@ body.nav-open {
   --accent: #f472b6;
 }
 
-/* Web dev: integrations — near-opaque panel, high-contrast copy */
+/* Web dev: integrations - near-opaque panel, high-contrast copy */
 .page-web .integration-build-card.glass {
   background: rgba(248, 250, 252, 0.98);
   border: 1px solid rgba(148, 163, 184, 0.35);
@@ -2410,7 +2410,7 @@ body.nav-open {
   color: var(--text);
 }
 
-/* ---------- Web: блок «Selected work» / «Избранные проекты» — hover + ::after (scroll-in см. после глобального reveal) ---------- */
+/* ---------- Web: блок «Selected work» / «Избранные проекты» - hover + ::after (scroll-in см. после глобального reveal) ---------- */
 .page-web #work .work-card {
   position: relative;
   z-index: 0;
@@ -3618,7 +3618,7 @@ z-index: 1;
   }
 }
 
-/* Card grids: one column ≤1023px — rules live here so they win over later base grid definitions */
+/* Card grids: one column ≤1023px - rules live here so they win over later base grid definitions */
 @media (max-width: 1023px) {
   .web3-pillar-grid,
   .usecases-grid,
@@ -3637,7 +3637,7 @@ z-index: 1;
 }
 
 /* =============================================================================
-   Premium polish — micro-interactions, scroll reveals, hero entrance
+   Premium polish - micro-interactions, scroll reveals, hero entrance
    (layout/structure unchanged; respects prefers-reduced-motion via .reduce-ui-motion)
    ============================================================================= */
 
@@ -3840,7 +3840,7 @@ main > section.section-inview .stack-grid > *:nth-child(4) {
   transition-delay: 0.19s;
 }
 
-/* Topbar: light lift on scroll implied by glass — subtle link motion */
+/* Topbar: light lift on scroll implied by glass - subtle link motion */
 @media (hover: hover) and (pointer: fine) {
   .topbar .nav > a {
     transition:

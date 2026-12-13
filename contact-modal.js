@@ -8,9 +8,11 @@
     button.addEventListener('click', () => {
       opener = button;
       const topic = button.dataset.contactTopic;
-      dialog.querySelector('#contact-modal-description').textContent = topic ? 'Ваше решение: ' + topic + '. Выберите удобный способ связи.' : 'Выберите удобный способ связи.';
+      dialog.querySelector('#contact-modal-description').textContent = topic
+        ? 'Тема - «' + topic + '». Расскажите о задаче в нескольких предложениях.'
+        : 'Расскажите, какую задачу хотите решить для себя или своей команды. Для начала хватит пары предложений.';
       const telegram = dialog.querySelector('a[href^="https://t.me/"]');
-      telegram.href = 'https://t.me/danproj' + (topic ? '?text=' + encodeURIComponent('Здравствуйте! Хочу обсудить решение «' + topic + '».') : '');
+      telegram.href = 'https://t.me/danproj' + (topic ? '?text=' + encodeURIComponent('Здравствуйте! Хочу обсудить «' + topic + '».') : '');
       dialog.showModal();
       document.body.classList.add('contact-modal-open');
     });

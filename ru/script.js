@@ -40,7 +40,7 @@ document
 window.addEventListener(
   "scroll",
   () => {
-    /* Slightly stronger parallax on fixed orbs — still lightweight */
+    /* Slightly stronger parallax on fixed orbs - still lightweight */
     const y = window.scrollY * 0.075;
     parallaxNodes.forEach((node) => {
       node.style.transform = `translateY(${y}px)`;
@@ -73,7 +73,7 @@ window.addEventListener(
   sections.forEach((sec) => io.observe(sec));
 })();
 
-/* Selected work (#work): отдельный reveal — иначе глобальный `.section-inview .glass { opacity:1 }` снимает скрытое состояние в один кадр и transition не виден */
+/* Selected work (#work): отдельный reveal - иначе глобальный `.section-inview .glass { opacity:1 }` снимает скрытое состояние в один кадр и transition не виден */
 (function initWorkCardsScrollReveal() {
   const section = document.querySelector("body.page-web main section#work[data-work-cards-reveal]");
   if (!section) return;
@@ -161,11 +161,11 @@ if (navToggle && siteNav) {
 
 /* ---------- Hero particles (falling “stars” on index hero) ----------
  * Tuning:
- *   HERO_PARTICLES.areaDivisor — меньше число → больше частиц (плотность ~ area / divisor).
- *   HERO_PARTICLES.maxCount — верхний предел числа частиц.
- *   HERO_PARTICLES.reducedMotionCount — сколько частиц при prefers-reduced-motion.
- *   HERO_PARTICLES.speedMul — множитель скорости падения/дрейфа (выше = интенсивнее движение).
- *   HERO_PARTICLES.alphaMin / alphaRange — базовая яркость и амплитуда мерцания (интенсивность свечения).
+ *   HERO_PARTICLES.areaDivisor - меньше число → больше частиц (плотность ~ area / divisor).
+ *   HERO_PARTICLES.maxCount - верхний предел числа частиц.
+ *   HERO_PARTICLES.reducedMotionCount - сколько частиц при prefers-reduced-motion.
+ *   HERO_PARTICLES.speedMul - множитель скорости падения/дрейфа (выше = интенсивнее движение).
+ *   HERO_PARTICLES.alphaMin / alphaRange - базовая яркость и амплитуда мерцания (интенсивность свечения).
  * Canvas выше .hero-overlay (z-index), иначе светлая пелена перекрывает звёзды.
  *
  * Пресет: плотный слой, яркость точек; текст остаётся над canvas (z-index контента).
@@ -326,13 +326,13 @@ const initAiSpeedSlider = () => {
     if (modeLabel && hintText) {
       if (t < 0.35) {
         modeLabel.textContent = "Classic delivery pace";
-        hintText.textContent = "Industry-standard timelines — solid, predictable, slower to market.";
+        hintText.textContent = "Industry-standard timelines - solid, predictable, slower to market.";
       } else if (t < 0.72) {
         modeLabel.textContent = "Hybrid acceleration";
-        hintText.textContent = "AI drafts and reviews in the loop — velocity ramps up measurably.";
+        hintText.textContent = "AI drafts and reviews in the loop - velocity ramps up measurably.";
       } else {
         modeLabel.textContent = "AI-accelerated";
-        hintText.textContent = "Production-grade velocity — human sign-off on architecture and risk.";
+        hintText.textContent = "Production-grade velocity - human sign-off on architecture and risk.";
       }
     }
   };
@@ -388,7 +388,7 @@ const TERMINAL_SCRIPT = `$ d-art orchestrate --project client-portal --strategy 
 ▸ build:    vite 5.4  →  bundle 218kb gzip
 ▸ deploy:   edge ▶ eu-west-1  │  cold 398ms
 
-✓ HUMAN_REVIEW: approved — ship approved
+✓ HUMAN_REVIEW: approved - ship approved
 ▸ production rollout … done in 3m 09s
 
 Ready. Your move.`;
@@ -1158,7 +1158,7 @@ const initPipelineTypewriter = () => {
   if (!titleText || !stepTexts.length) return;
 
   let runToken = 0;
-  /** Один успешный прогон — дальше только статика (без цикла) */
+  /** Один успешный прогон - дальше только статика (без цикла) */
   let hasPlayed = false;
   /** Уже запускали печать (хотя бы раз); иначе первый stop() при «секция ниже экрана» ломал бы старт */
   let runStarted = false;
@@ -1273,4 +1273,4 @@ initWeb3ChainCanvas();
 initWeb3ChartCanvas();
 initWeb3HeroBlock();
 
-/* Contact widget loads via contact-widget.js (defer) with data-api-url — no init here */
+/* Contact widget loads via contact-widget.js (defer) with data-api-url - no init here */

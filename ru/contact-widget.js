@@ -1,5 +1,5 @@
 /**
- * D-Art Contact Widget — модальная заявка (имя + телефон) + плавающий AI-чат.
+ * D-Art Contact Widget - модальная заявка (имя + телефон) + плавающий AI-чат.
  * @license MIT
  *
  * data-cw-start → модалка с формой (POST {apiUrl}{leadPath}, по умолчанию /lead)
@@ -29,7 +29,7 @@
     close: 'Close',
     fabLabel: 'Open chat',
     startTitle: 'Discuss your project',
-    startLead: 'Leave your name and phone — we’ll get back to you shortly.',
+    startLead: 'Leave your name and phone - we’ll get back to you shortly.',
     labelName: 'Your name',
     labelPhone: 'Phone',
     placeholderName: 'Jane Doe',
@@ -44,7 +44,7 @@
     errNetwork: 'Could not send. Check your connection and try again.',
     errServer: 'Something went wrong. Please try again later.',
     chatTitle: 'Message us',
-    chatHint: 'Write your question — the AI assistant will reply.',
+    chatHint: 'Write your question - the AI assistant will reply.',
     chatPlaceholder: 'Describe your project or question…',
     send: 'Send',
     typing: 'Typing…',
@@ -58,7 +58,7 @@
     close: 'Закрыть',
     fabLabel: 'Открыть чат',
     startTitle: 'Обсудить проект',
-    startLead: 'Оставьте имя и телефон — мы свяжемся с вами в ближайшее время.',
+    startLead: 'Оставьте имя и телефон - мы свяжемся с вами в ближайшее время.',
     labelName: 'Ваше имя',
     labelPhone: 'Телефон',
     placeholderName: 'Великов Василий',
