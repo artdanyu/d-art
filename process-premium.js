@@ -10,8 +10,8 @@
   horizontal.addEventListener('change', orient);
   orient();
   let active = 0, elapsed = 0, last = 0, frame = 0;
-  let visible = false, hovered = false, stopped = reduced.matches;
-  const canRun = () => visible && !horizontal.matches && !hovered && !stopped && !document.hidden && !reduced.matches;
+  let visible = false, stopped = reduced.matches;
+  const canRun = () => visible && !stopped && !document.hidden;
   function choose(index, manual = false) {
     active = (index + tabs.length) % tabs.length;
     elapsed = 0; last = 0;
@@ -52,13 +52,13 @@
       if(next!==undefined){event.preventDefault();choose(next,true);tabs[next].focus();}
     });
   });
-  const updatePause=()=>{pause.textContent=stopped?'Продолжить цикл':'Приостановить цикл';pause.setAttribute('aria-pressed',String(stopped));pause.hidden=reduced.matches || horizontal.matches;};
+  const updatePause = () => {
+    pause.textContent = stopped ? 'Включить автопоказ' : 'Приостановить автопоказ';
+    pause.setAttribute('aria-pressed', String(stopped));
+  };
   pause.addEventListener('click',()=>{stopped=!stopped;updatePause();sync();});
-  panel.addEventListener('pointerenter',event=>{if(event.pointerType==='mouse'){hovered=true;sync();}});
-  panel.addEventListener('pointerleave',()=>{hovered=false;sync();});
   document.addEventListener('visibilitychange',sync);
   reduced.addEventListener('change',()=>{stopped=reduced.matches;updatePause();sync();});
   new IntersectionObserver(entries=>{visible=entries[0].isIntersecting;sync();},{threshold:0}).observe(panel);
-  horizontal.addEventListener("change", () => { updatePause(); sync(); });
   updatePause();sync();
 })();
