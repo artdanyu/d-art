@@ -20,6 +20,8 @@
     }
     if (control.hasAttribute('data-cw-start')) {
       track('contact_open', source, control.closest('details')?.id || 'general');
+    } else if (control.matches('.meeting-link')) {
+      track('contact_click', source, 'telegram_anton');
     } else if (href.startsWith('tel:') || href.startsWith('https://t.me/danproj')) {
       track('contact_click', source, href.startsWith('tel:') ? 'phone' : 'telegram');
     } else if (source === 'work' && href.startsWith('https:')) {

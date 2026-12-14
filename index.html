@@ -30,7 +30,7 @@
     <link rel="stylesheet" href="commercial-premium.css?v=1" />
     <link rel="stylesheet" href="design-refinement.css?v=12" />
     <link rel="stylesheet" href="theme-preview.css?v=8" />
-    <link rel="stylesheet" href="landing.css?v=3" />
+    <link rel="stylesheet" href="landing.css?v=5" />
     <script src="theme-preview.js?v=2" defer></script>
   </head>
   <body class="page-landing">
@@ -499,20 +499,48 @@
       </section>
 
       <section class="section" id="about" aria-labelledby="about-title">
-        <div class="container profile">
-          <div class="profile-heading">
-            <img src="Images/danil-artamonov.webp" width="144" height="144" alt="Данил Артамонов" loading="lazy" decoding="async">
-            <div>
-              <p>Кто стоит за D-Art</p>
-              <h2 id="about-title">Данил Артамонов</h2>
-            </div>
+        <div class="container">
+          <h2 id="about-title">Команда D-Art</h2>
+          <div class="team">
+            <article class="member">
+              <div class="portrait"><img src="Images/danil-artamonov.webp" alt="" width="144" height="144" loading="lazy" decoding="async"></div>
+              <div class="member-heading">
+                <h3>Данил</h3>
+                <span class="member-city">Сочи</span>
+                <p>Цифровые продукты и внедрение ИИ</p>
+              </div>
+              <div class="member-bio">
+                <p>Более 20 лет в ИТ, два высших образования. Работал в финтехе, создавал и развивал цифровые продукты, управлял собственными проектами.</p>
+                <p>Лично участвует в каждом проекте D-Art - от обсуждения задачи с клиентом до разработки и запуска.</p>
+              </div>
+            </article>
+            <article class="member">
+              <div class="portrait portrait-medgari"><img src="Images/medgari.webp" alt="" width="144" height="144" loading="lazy" decoding="async"></div>
+              <div class="member-heading">
+                <h3>Медгари</h3>
+                <span class="member-city">Сочи</span>
+                <p>Искусственный интеллект и машинное обучение</p>
+              </div>
+              <div class="member-bio">
+                <p>Более 25 лет в ИТ. Десять лет руководил ИТ-департаментом пятизвёздочного отеля. Создавал корпоративную ИТ-инфраструктуру с нуля.</p>
+                <p>Работает с Python и большими языковыми моделями (LLM). Создаёт RAG-системы, которые находят нужные сведения в документах компании и на их основе отвечают на вопросы.</p>
+              </div>
+            </article>
+            <article class="member">
+              <div class="portrait portrait-anton"><img src="Images/anton.webp" alt="" width="144" height="144" loading="lazy" decoding="async"></div>
+              <div class="member-heading">
+                <h3>Антон</h3>
+                <span class="member-city">Санкт-Петербург</span>
+                <p>Исследование рынка ИИ и подбор моделей</p>
+              </div>
+              <div class="member-bio">
+                <p>Изучает новые ИИ-модели и сравнивает их на задачах клиентов - от обработки документов до консультаций по товарам.</p>
+                <p>Помогает выбрать между облачным сервисом и запуском модели на собственном оборудовании с учётом бюджета и требований к защите данных.</p>
+                <a class="meeting-link" href="https://t.me/AvComp77?text=%D0%90%D0%BD%D1%82%D0%BE%D0%BD%2C%20%D0%B7%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B4%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%D0%B8%D1%82%D1%8C%D1%81%D1%8F%20%D0%BE%20%D0%B2%D1%81%D1%82%D1%80%D0%B5%D1%87%D0%B5%20%D0%B2%20%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3%D0%B5%20%D0%B8%20%D0%BE%D0%B1%D1%81%D1%83%D0%B4%D0%B8%D1%82%D1%8C%20%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82." target="_blank" rel="noopener noreferrer">Договориться о встрече в Петербурге <span aria-hidden="true">↗</span></a>
+              </div>
+            </article>
           </div>
-          <div class="profile-copy">
-            <p>Более 20 лет опыта в ИТ и два высших образования. Работал в финтехе, создавал и развивал цифровые продукты, управлял собственными проектами.</p>
-            <p>Сегодня автор разрабатывает продукты на базе искусственного интеллекта и внедряет ИИ в бизнес-процессы.</p>
-            <p>Лично участвует в каждом проекте - от обсуждения задачи и проработки идеи до разработки и запуска.</p>
-            <p class="profile-goal">Цель D-Art - создавать продукты, которые приносят реальную пользу людям.</p>
-          </div>
+          <p class="team-goal">Цель D-Art - создавать продукты, которые приносят реальную пользу людям.</p>
         </div>
       </section>
 
@@ -565,11 +593,11 @@
         <a class="end-brand" href="#hero"><img src="Images/dart-symbol.png" width="36" height="40" alt="">D-Art</a>
         <nav aria-label="Навигация в подвале">
           <a href="#direction">Решения</a><a href="#work">Проекты</a>
-          <a href="#pricing">Стоимость</a><a href="#about">Об авторе</a><a href="#faq">Вопросы</a>
+          <a href="#pricing">Стоимость</a><a href="#about">Команда</a><a href="#faq">Вопросы</a>
         </nav>
       </div>
     </footer>
-    <script src="landing.js" defer></script>
+    <script src="landing.js?v=2" defer></script>
 <script src="script.js"></script>
     <script src="process-premium.js?v=4"></script>
     <dialog class="contact-modal" id="contact-modal" aria-labelledby="contact-modal-title" aria-describedby="contact-modal-description">
@@ -586,7 +614,7 @@
       </a>
     </dialog>
     <script src="solutions-premium.js?v=2"></script>
-    <script src="contact-modal.js?v=5"></script>
+    <script src="contact-modal.js?v=6"></script>
     <script src="light-space.js?v=2"></script>
 </body>
 </html>

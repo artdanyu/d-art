@@ -12,7 +12,8 @@
         ? 'Тема - «' + topic + '». Расскажите о задаче в нескольких предложениях.'
         : 'Расскажите, какую задачу хотите решить для себя или своей команды. Для начала хватит пары предложений.';
       const telegram = dialog.querySelector('a[href^="https://t.me/"]');
-      telegram.href = 'https://t.me/danproj' + (topic ? '?text=' + encodeURIComponent('Здравствуйте! Хочу обсудить «' + topic + '».') : '');
+      const message = button.dataset.contactMessage || (topic ? 'Здравствуйте! Хочу обсудить «' + topic + '».' : '');
+      telegram.href = 'https://t.me/danproj' + (message ? '?text=' + encodeURIComponent(message) : '');
       dialog.showModal();
       document.body.classList.add('contact-modal-open');
     });
