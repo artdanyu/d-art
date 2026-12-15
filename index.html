@@ -30,7 +30,7 @@
     <link rel="stylesheet" href="commercial-premium.css?v=1" />
     <link rel="stylesheet" href="design-refinement.css?v=12" />
     <link rel="stylesheet" href="theme-preview.css?v=8" />
-    <link rel="stylesheet" href="landing.css?v=5" />
+    <link rel="stylesheet" href="landing.css?v=7" />
     <script src="theme-preview.js?v=2" defer></script>
   </head>
   <body class="page-landing">
@@ -80,10 +80,6 @@
           <div class="module-art" aria-hidden="true">
             <img class="premium-sculpture" src="Images/hero-modules.webp" width="1536" height="1024" alt="" fetchpriority="high" />
           </div>
-          <a class="module-link key-code" href="#solution-web"><span>Разработка</span></a>
-          <a class="module-link key-gear" href="#solution-automation"><span>Автоматизация</span></a>
-          <a class="module-link key-chart" href="#solution-executive"><span>Аналитика</span></a>
-          <a class="module-link key-star" href="#solution-sales"><span>ИИ-помощники</span></a>
         </div>
         <div class="proof-strip">
           <a href="#work">Собственные ИИ-продукты</a>
@@ -159,16 +155,15 @@
                 <span class="offering-overview">
                   <span class="offering-label">КОМАНДА</span>
                   <span class="offering-title" id="offering-title-executive">ИИ для сотрудников и руководителей</span>
-                  <span class="offering-description" id="offering-desc-executive">Находит ответы в документах и собирает сводки из CRM, 1С и таблиц.</span>
+                  <span class="offering-description" id="offering-desc-executive">Собирает сводки из CRM, 1С и таблиц и сообщает об отклонениях от плана.</span>
                   <span class="offering-more"><span class="when-closed">Как это работает</span><span class="when-open">Свернуть</span><i aria-hidden="true">↓</i></span>
                 </span>
               </summary>
               <div class="offering-body">
-                <p>Сотруднику нужна инструкция, а руководителю - сводка продаж за неделю.</p>
-                <ul><li>Помощник ищет ответ в регламентах и показывает источник.</li><li>Собирает показатели из подключённых систем.</li><li>Сообщает об отклонениях от заданных значений.</li></ul>
-                <div class="solution-outcome"><span>РЕЗУЛЬТАТ</span><p>Команда быстрее находит нужные сведения, а руководитель получает отчёт без ручной сверки таблиц.</p></div>
+                <p>К планёрке нужна сводка продаж за неделю. Сделки ведут в CRM, оплаты хранятся в 1С, а план отдела - в таблице.</p>
+                <ul><li>Помощник собирает показатели из подключённых систем.</li><li>Сравнивает фактические продажи с планом.</li><li>Отмечает сделки, по которым ещё не поступила оплата.</li></ul>
+                <div class="solution-outcome"><span>РЕЗУЛЬТАТ</span><p>Руководитель видит выполнение плана, а менеджеры знают, по каким сделкам уточнить оплату.</p></div>
                 <button type="button" class="solution-cta" data-cw-start data-contact-topic="ИИ для сотрудников и руководителей">Обсудить внедрение <span aria-hidden="true">↗</span></button>
-                <a class="case-jump" href="#case-hotel">Пример проекта ↓</a>
               </div>
             </details>
             <details class="offering-card" id="solution-web">
@@ -205,6 +200,42 @@
                 <div class="solution-outcome"><span>РЕЗУЛЬТАТ</span><p>Клиент управляет записью в мессенджере. Администратор видит изменения в расписании.</p></div>
                 <button type="button" class="solution-cta" data-cw-start data-contact-topic="Боты и мини-приложения">Обсудить внедрение <span aria-hidden="true">↗</span></button>
                 <a class="case-jump" href="#case-generator">Пример проекта ↓</a>
+              </div>
+            </details>
+            <details class="offering-card" id="solution-pto">
+              <summary aria-labelledby="offering-title-pto" aria-describedby="offering-desc-pto">
+                <span class="offering-icon" aria-hidden="true"><img src="Images/pto-towers.svg" width="112" height="112" alt="" loading="lazy" decoding="async" /></span>
+                <span class="offering-overview">
+                  <span class="offering-label">СТРОИТЕЛЬСТВО</span>
+                  <span class="offering-title" id="offering-title-pto">ИИ для строительства</span>
+                  <span class="offering-description" id="offering-desc-pto">Сверяет акты КС-2 со сметами и журналами работ до подписания документов.</span>
+                  <span class="offering-more"><span class="when-closed">Как это работает</span><span class="when-open">Свернуть</span><i aria-hidden="true">↓</i></span>
+                </span>
+              </summary>
+              <div class="offering-body">
+                <p>Подрядчик прислал акт. Инженеру ПТО нужно проверить, совпадают ли объёмы работ в документах.</p>
+                <ul><li>Агент сопоставляет позиции акта со сметой и журналом работ.</li><li>Распознаёт пометки на сканах и фотографиях исполнительной документации.</li><li>Показывает расхождения и рассчитывает сумму по спорным позициям, если известны цены.</li></ul>
+                <div class="solution-outcome"><span>РЕЗУЛЬТАТ</span><p>Инженер видит, какие строки проверить и на какие документы сослаться при обсуждении с подрядчиком.</p></div>
+                <button type="button" class="solution-cta" data-cw-start data-contact-topic="ИИ для строительства">Обсудить внедрение <span aria-hidden="true">↗</span></button>
+                <a class="case-jump" href="#case-pto">Пример проекта ↓</a>
+              </div>
+            </details>
+            <details class="offering-card" id="solution-knowledge">
+              <summary aria-labelledby="offering-title-knowledge" aria-describedby="offering-desc-knowledge">
+                <span class="offering-icon" aria-hidden="true"><img src="Images/solution-knowledge-lavender.webp" width="112" height="112" alt="" loading="lazy" decoding="async" /></span>
+                <span class="offering-overview">
+                  <span class="offering-label">КОРПОРАТИВНЫЙ ИИ</span>
+                  <span class="offering-title" id="offering-title-knowledge">Корпоративные базы знаний</span>
+                  <span class="offering-description" id="offering-desc-knowledge">Помощник отвечает на вопросы по внутренним инструкциям и показывает источники.</span>
+                  <span class="offering-more"><span class="when-closed">Как это работает</span><span class="when-open">Свернуть</span><i aria-hidden="true">↓</i></span>
+                </span>
+              </summary>
+              <div class="offering-body">
+                <p>Клиент ждёт ответа, а нужная инструкция затерялась среди сотен документов.</p>
+                <ul><li>Собираем регламенты, справочники и техническую документацию в единую базу.</li><li>Настраиваем поиск по смыслу вопроса и доступ для разных групп сотрудников.</li><li>Проверяем ответы на примерах из практики вашей команды.</li></ul>
+                <div class="solution-outcome"><span>РЕЗУЛЬТАТ</span><p>Сотрудник получает ответ и может сразу сверить его с нужным разделом инструкции.</p></div>
+                <button type="button" class="solution-cta" data-cw-start data-contact-topic="Корпоративные базы знаний">Обсудить базу знаний <span aria-hidden="true">↗</span></button>
+                <a class="case-jump" href="#case-hotel">Пример проекта ↓</a>
               </div>
             </details>
             <details class="offering-card" id="solution-automation">
@@ -255,9 +286,33 @@
           <header class="section-header">
             <h2>Что мы уже создали</h2>
             <p class="section-lead">
-            От поиска по технической документации до выпуска постов в Telegram.
+            От проверки строительных актов до поиска по базе знаний и ведения соцсетей.
             </p>
           </header>
+
+          <article id="case-pto" aria-labelledby="pto-title">
+            <div class="pto-copy">
+              <span class="pto-label">Строительство · Автоматизация ПТО</span>
+              <h3 id="pto-title">ИИ-агент для строительных компаний</h3>
+              <p>Перед подписанием акта КС-2 инженеру важно понять, какие объёмы работ подтверждены документами и сколько стоят спорные позиции.</p>
+              <p>Агент сверяет акт со сметой и журналом работ, проверяет пометки на чертежах. Для каждой рассчитанной суммы показывает источник и формулу. Решение остаётся за инженером.</p>
+              <div class="pto-actions">
+                <a class="action" href="ai-pto/index.html">Подробнее о решении →</a>
+                <button type="button" data-cw-start data-contact-topic="Демонстрация ИИ-агента ПТО" data-contact-message="Здравствуйте! Хочу посмотреть демонстрацию ИИ-агента ПТО для проверки строительной документации.">Запросить демо ↗</button>
+              </div>
+            </div>
+            <div class="pto-report">
+              <img src="Images/pto-towers.svg" alt="" width="180" height="180" loading="lazy" decoding="async">
+              <p class="pto-label">Демо-объект</p>
+              <h4>Проверка документации</h4>
+              <dl>
+                <div><dt>Проверено листов</dt><dd>40</dd></div>
+                <div><dt>Расхождений с актом</dt><dd>43</dd></div>
+                <div><dt>Сумма под риском</dt><dd>1 850 000 ₽</dd></div>
+              </dl>
+              <p class="pto-note">Спорные позиции составляют 5,42% суммы акта на демонстрационном объекте.</p>
+            </div>
+          </article>
 
           <article id="case-hotel" class="hotel-project" aria-labelledby="hotel-project-title">
             <div class="hotel-project__copy">
@@ -531,12 +586,12 @@
               <div class="member-heading">
                 <h3>Антон</h3>
                 <span class="member-city">Санкт-Петербург</span>
-                <p>Исследование рынка ИИ и подбор моделей</p>
+                <p>Исследование ИИ и отраслевые решения</p>
               </div>
               <div class="member-bio">
-                <p>Изучает новые ИИ-модели и сравнивает их на задачах клиентов - от обработки документов до консультаций по товарам.</p>
-                <p>Помогает выбрать между облачным сервисом и запуском модели на собственном оборудовании с учётом бюджета и требований к защите данных.</p>
-                <a class="meeting-link" href="https://t.me/AvComp77?text=%D0%90%D0%BD%D1%82%D0%BE%D0%BD%2C%20%D0%B7%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B4%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%D0%B8%D1%82%D1%8C%D1%81%D1%8F%20%D0%BE%20%D0%B2%D1%81%D1%82%D1%80%D0%B5%D1%87%D0%B5%20%D0%B2%20%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3%D0%B5%20%D0%B8%20%D0%BE%D0%B1%D1%81%D1%83%D0%B4%D0%B8%D1%82%D1%8C%20%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82." target="_blank" rel="noopener noreferrer">Договориться о встрече в Петербурге <span aria-hidden="true">↗</span></a>
+                <p>Работает над <a href="#case-pto">ИИ-агентом для ПТО</a>, который помогает инженерам проверять акты и исполнительную документацию.</p>
+                <p>Следит за развитием ИИ, сравнивает модели для задач заказчика и помогает выбрать между облачным сервисом и запуском на собственном оборудовании.</p>
+                <a class="meeting-link" href="https://t.me/AvComp77?text=%D0%90%D0%BD%D1%82%D0%BE%D0%BD%2C%20%D0%B7%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B4%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%D0%B8%D1%82%D1%8C%D1%81%D1%8F%20%D0%BE%20%D0%B2%D1%81%D1%82%D1%80%D0%B5%D1%87%D0%B5%20%D0%B2%20%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3%D0%B5%20%D0%B8%20%D0%BE%D0%B1%D1%81%D1%83%D0%B4%D0%B8%D1%82%D1%8C%20%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82." target="_blank" rel="noopener noreferrer">Договориться о встрече в Питере <span aria-hidden="true">↗</span></a>
               </div>
             </article>
           </div>
@@ -597,7 +652,7 @@
         </nav>
       </div>
     </footer>
-    <script src="landing.js?v=2" defer></script>
+    <script src="landing.js?v=3" defer></script>
 <script src="script.js"></script>
     <script src="process-premium.js?v=4"></script>
     <dialog class="contact-modal" id="contact-modal" aria-labelledby="contact-modal-title" aria-describedby="contact-modal-description">

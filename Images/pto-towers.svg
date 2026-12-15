@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="west" x2="1" y2=".35">
+      <stop stop-color="#7a9ae7"/><stop offset=".13" stop-color="#dfeeff"/>
+      <stop offset=".6" stop-color="#9abdfc"/><stop offset="1" stop-color="#edf9ff"/>
+    </linearGradient>
+    <linearGradient id="east" x2=".9" y2=".65">
+      <stop stop-color="#6078d4"/><stop offset=".55" stop-color="#98aeff"/>
+      <stop offset=".92" stop-color="#506abe"/><stop offset="1" stop-color="#a6d5ff"/>
+    </linearGradient>
+    <linearGradient id="roof" x2="1" y2="1">
+      <stop stop-color="#f6fbff"/><stop offset=".5" stop-color="#b5ceff"/><stop offset="1" stop-color="#fff"/>
+    </linearGradient>
+    <radialGradient id="shadow"><stop stop-color="#4a6cd3" stop-opacity=".5"/><stop offset="1" stop-color="#687be6" stop-opacity="0"/></radialGradient>
+    <g id="floor" stroke="#f7ffff" stroke-width=".85" stroke-linejoin="round">
+      <path fill="url(#west)" d="M0 0 36 17v14L0 14Z"/>
+      <path fill="url(#east)" d="M36 17 72 0v14L36 31Z"/>
+      <path fill="none" opacity=".68" d="M9 4v14m9-10v14m9-9v14m18 0V13m9 9V8m9 10V4"/>
+      <path fill="none" stroke="#405ab1" stroke-opacity=".48" stroke-width="2" d="m0 12 36 17 36-17"/>
+    </g>
+    <g id="top">
+      <path fill="url(#roof)" stroke="#edfaff" stroke-width="2" d="M0 0 36-17 72 0 36 17Z"/>
+      <path fill="none" stroke="#6783d3" d="M8 0 36-13 64 0 36 13Z"/>
+      <path fill="#fff" opacity=".75" d="M17 0 36-9 55 0 36 9Z"/>
+    </g>
+    <g id="low">
+      <use href="#floor" y="42"/><use href="#floor" y="28"/><use href="#floor" y="14"/><use href="#floor"/>
+      <use href="#top"/>
+    </g>
+  </defs>
+  <ellipse cx="100" cy="157" rx="100" ry="41" fill="url(#shadow)"/>
+  <g stroke-linejoin="round">
+    <path fill="url(#east)" stroke="#92adee" d="m7 138 93 44 93-44v9l-93 44-93-44Z"/>
+    <path fill="url(#roof)" stroke="#f5ffff" stroke-width="2" d="m7 138 93-44 93 44-93 44Z"/>
+    <g transform="translate(74 34)">
+      <use href="#floor" y="98"/><use href="#floor" y="84"/><use href="#floor" y="70"/><use href="#floor" y="56"/>
+      <use href="#low"/>
+    </g>
+    <use href="#low" x="24" y="79"/>
+    <use href="#low" x="98" y="96"/>
+  </g>
+</svg>

@@ -115,7 +115,8 @@
 #solution-avito,#solution-bots { --day:#136c97; --night:#7ed6ff; --shift:-66deg; }
 #solution-smm { --day:#a34489; --night:#f2a9da; --shift:46deg; }
 #solution-sales,#solution-custom { --day:#514ab3; --night:#b5afff; --shift:-26deg; }
-#solution-executive { --day:#7539aa; --night:#d2adff; --shift:0deg; }
+#solution-executive,#solution-knowledge { --day:#7539aa; --night:#d2adff; --shift:0deg; }
+#solution-pto { --day:#345bc1; --night:#8baaff; --shift:0deg; }
 #solution-web { --day:#345bc1; --night:#8baaff; --shift:-46deg; }
 #solution-automation { --day:#08756d; --night:#69d9cc; --shift:-105deg; }
 #direction .offering-card {
@@ -162,7 +163,79 @@
 }
 .bespoke h3 { color:var(--ink); font-size:25px; font-weight:550; letter-spacing:-.04em; }
 .bespoke p,.price-intro p { margin:9px 0 0; max-width:600px; color:var(--copy); line-height:1.6; }
+#direction #solution-pto .offering-icon img { filter:none; mask-image:none; }
 #work .product-focus { font-size:13px; }
+.member-bio a { color:var(--accent); text-underline-offset:3px; }
+#case-pto {
+  --blue:#385cae;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:clamp(24px,3vw,44px);
+  align-items:center;
+  padding:clamp(24px,3vw,42px);
+  border:1px solid var(--line);
+  border-radius:30px;
+  background:radial-gradient(ellipse at 85% 30%,#89beff47,transparent 62%),linear-gradient(130deg,var(--surface),var(--wash));
+  color:var(--ink);
+  text-align:left;
+}
+[data-theme="dark"] #case-pto { --blue:#a2c6ff; }
+#case-pto .pto-label {
+  color:var(--blue);
+  font:600 11px/1.55 Inter,sans-serif;
+  letter-spacing:.11em;
+  text-transform:uppercase;
+  margin:0;
+}
+#case-pto h3 { margin:15px 0 20px; font:500 clamp(28px,2.7vw,40px)/1.14 Inter,sans-serif; letter-spacing:-.045em; text-wrap:balance; }
+.pto-copy p { color:var(--copy); margin:0 0 16px; font:400 15px/1.65 Inter,sans-serif; }
+.pto-actions { display:flex; flex-wrap:wrap; align-items:center; gap:6px 20px; margin-top:22px; }
+.pto-actions a { text-decoration:none; }
+.pto-actions button { color:var(--accent); font:550 15px/1.4 Inter,sans-serif; border:none; background:none; cursor:pointer; padding:12px 0; }
+.pto-actions button:hover { text-decoration:underline; text-underline-offset:4px; }
+.pto-report {
+  position:relative;
+  isolation:isolate;
+  border:1px solid var(--line);
+  border-radius:22px;
+  background:var(--surface);
+  padding:clamp(22px,2.3vw,34px);
+}
+.pto-report::before {
+  content:"";
+  position:absolute;
+  inset:0;
+  z-index:-1;
+  border-radius:inherit;
+  background:linear-gradient(90deg,#689cea26 1px,transparent 1px),linear-gradient(#689cea26 1px,transparent 1px);
+  background-size:18px 18px;
+  mask-image:radial-gradient(ellipse at top right,black,transparent 68%);
+}
+.pto-report img { position:absolute; top:3%; right:4%; width:27%; max-width:140px; height:auto; }
+.pto-report h4 { max-width:68%; font:550 clamp(22px,2vw,30px)/1.18 Inter,sans-serif; letter-spacing:-.04em; margin:9px 0 28px; }
+.pto-report dl { margin:0; }
+.pto-report dl div { border-top:1px solid var(--line); display:flex; gap:10px; justify-content:space-between; align-items:center; padding:12px 0; }
+.pto-report dt { color:var(--copy); font:400 15px/1.45 Inter,sans-serif; }
+.pto-report dd { margin:0; color:var(--blue); font:550 22px/1.2 Inter,sans-serif; white-space:nowrap; letter-spacing:-.035em; }
+.pto-report dl div:last-child dd { color:var(--accent); font-size:clamp(24px,2.1vw,32px); }
+.pto-note { color:var(--copy); font:400 13px/1.5 Inter,sans-serif; margin:4px 0 0; }
+@media(min-width:1024px) {
+  #work #case-hotel .hotel-project__art { grid-area:1/1; }
+}
+@media(max-width:900px) {
+  #case-pto { grid-template-columns:minmax(0,1fr); }
+  .pto-report img { width:100px; }
+  .pto-report h4 { max-width:13ch; }
+}
+@media(max-width:540px) {
+  #case-pto { padding:21px 16px 16px; border-radius:24px; }
+  .pto-report { padding:17px; border-radius:17px; }
+  .pto-report img { width:27%; top:12px; }
+  .pto-report h4 { font-size:clamp(18px,5.2vw,22px); margin-bottom:18px; }
+  .pto-report dt { font-size:14px; }
+  .pto-report dl div:last-child { flex-direction:column; align-items:flex-start; gap:5px; }
+  .pto-copy .action { font-size:14px; padding-inline:16px; }
+}
 #work .product-launch-art { container-type:inline-size; }
 #work .product-monogram { font-size:min(72px,17cqw); }
 #work .product-launch-art img { min-width:0; }

@@ -19,7 +19,7 @@
       document.getElementById('process-tab-' + control.dataset.stage)?.click();
     }
     if (control.hasAttribute('data-cw-start')) {
-      track('contact_open', source, control.closest('details')?.id || 'general');
+      track('contact_open', source, control.closest('details,article[id]')?.id || 'general');
     } else if (control.matches('.meeting-link')) {
       track('contact_click', source, 'telegram_anton');
     } else if (href.startsWith('tel:') || href.startsWith('https://t.me/danproj')) {
